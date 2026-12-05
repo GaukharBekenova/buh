@@ -44,6 +44,6 @@ window.SITE_CONFIG = {
   ogImage: "assets/images/hero.jpg",
 
   // ——— Подвал ———
-  copyrightOrg: 'ТОО "iStep.kz"',
+  copyrightOrg: 'ТОО "iStep KZ"',
   year: new Date().getFullYear()
 };
