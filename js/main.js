@@ -53,7 +53,9 @@
     if (cfg.copyrightOrg) setText("[data-config='copyrightOrg']", cfg.copyrightOrg);
     if (cfg.year) setText("[data-config='year']", String(cfg.year));
 
-    if (cfg.phone) {
+    var hasPhone = Boolean(cfg.phone);
+    showIf("[data-show='phone']", hasPhone);
+    if (hasPhone) {
       setText("[data-config='phone']", cfg.phone);
       setHref("[data-config-href='phone']", telLink());
     }
