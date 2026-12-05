@@ -1060,6 +1060,10 @@ textarea {
   align-items: start;
 }
 
+.contact-simple {
+  max-width: 36rem;
+}
+
 .contact-list {
   display: grid;
   gap: 1rem;

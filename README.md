@@ -10,7 +10,7 @@
 
 ```
 index.html          — главная (одностраничник)
-privacy.html        — политика конфиденциальности
+assets/docs/politika-konfidencialnosti.pdf        — политика конфиденциальности
 css/style.css       — стили
 js/config.js        — контакты и тексты (редактируйте в первую очередь)
 js/main.js          — меню, формы → WhatsApp, анимации, вкладки
