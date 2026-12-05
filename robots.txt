@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iStepKz.github.io/tax-accounting-kz/sitemap.xml
