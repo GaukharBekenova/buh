@@ -142,6 +142,29 @@
     }
   }
 
+  function headerOffset() {
+    var raw = getComputedStyle(document.documentElement).getPropertyValue("--header-h");
+    var n = parseFloat(raw);
+    return isNaN(n) ? 72 : n;
+  }
+
+  function revealIn(root) {
+    if (!root) return;
+    var scope = root.classList && root.classList.contains("reveal") ? root : null;
+    if (scope) scope.classList.add("is-visible");
+    $all(".reveal", root).forEach(function (el) {
+      el.classList.add("is-visible");
+    });
+  }
+
+  function scrollToTarget(target) {
+    if (!target) return;
+    revealIn(target.closest("section") || target);
+    revealIn(target);
+    var top = target.getBoundingClientRect().top + window.pageYOffset - headerOffset();
+    window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+  }
+
   /* ——— Header scroll + mobile menu ——— */
   function initHeader() {
     var header = $(".site-header");
@@ -155,28 +178,45 @@
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
 
-    if (toggle && nav) {
-      function setMenu(open) {
-        nav.classList.toggle("is-open", open);
-        toggle.setAttribute("aria-expanded", open ? "true" : "false");
-        toggle.setAttribute("aria-label", open ? "Закрыть меню" : "Открыть меню");
-        document.body.style.overflow = open ? "hidden" : "";
-      }
+    function setMenu(open) {
+      if (!toggle || !nav) return;
+      nav.classList.toggle("is-open", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Закрыть меню" : "Открыть меню");
+      document.body.style.overflow = open ? "hidden" : "";
+    }
 
+    if (toggle && nav) {
       toggle.addEventListener("click", function () {
         setMenu(!nav.classList.contains("is-open"));
-      });
-
-      $all("a", nav).forEach(function (link) {
-        link.addEventListener("click", function () {
-          setMenu(false);
-        });
       });
 
       document.addEventListener("keydown", function (e) {
         if (e.key === "Escape") setMenu(false);
       });
     }
+
+    $all('a[href^="#"]').forEach(function (link) {
+      link.addEventListener("click", function (e) {
+        var href = link.getAttribute("href");
+        if (!href || href === "#" || href === "#top") {
+          if (href === "#top") {
+            e.preventDefault();
+            setMenu(false);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
+          return;
+        }
+        var target = document.querySelector(href);
+        if (!target) return;
+        e.preventDefault();
+        setMenu(false);
+        requestAnimationFrame(function () {
+          scrollToTarget(target);
+          if (history.replaceState) history.replaceState(null, "", href);
+        });
+      });
+    });
   }
 
   /* ——— Reveal on scroll ——— */
@@ -200,12 +240,22 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+      { threshold: 0.08, rootMargin: "0px 0px -8% 0px" }
     );
 
     items.forEach(function (el) {
       io.observe(el);
     });
+
+    if (location.hash) {
+      var hashed = document.querySelector(location.hash);
+      if (hashed) {
+        revealIn(hashed.closest("section") || hashed);
+        requestAnimationFrame(function () {
+          scrollToTarget(hashed);
+        });
+      }
+    }
   }
 
   /* ——— ИП / ТОО tabs ——— */

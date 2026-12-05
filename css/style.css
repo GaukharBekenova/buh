@@ -31,7 +31,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--header-h) + 12px);
+  scroll-padding-top: var(--header-h);
 }
 
 body {
@@ -108,8 +108,13 @@ textarea {
 }
 
 .section {
-  padding: clamp(4rem, 8vw, 6.5rem) 0;
+  padding: clamp(2.25rem, 4.5vw, 3.75rem) 0;
   position: relative;
+  scroll-margin-top: var(--header-h);
+}
+
+#calc {
+  scroll-margin-top: calc(var(--header-h) + 0.75rem);
 }
 
 .section--gray {
@@ -144,7 +149,7 @@ textarea {
   max-width: 36rem;
   color: var(--text-muted);
   font-size: 1.05rem;
-  margin-bottom: 2.5rem;
+  margin-bottom: 1.5rem;
 }
 
 .section--navy .section__lead {
@@ -526,7 +531,8 @@ textarea {
 }
 
 .about-photos figure:first-child img {
-  min-height: 420px;
+  min-height: min(360px, 55vh);
+  max-height: 52vh;
 }
 
 .about-copy .placeholder-note {
@@ -589,7 +595,7 @@ textarea {
   border: 1px solid var(--gray-mid);
   border-radius: 999px;
   gap: 0.25rem;
-  margin-bottom: 2rem;
+  margin-bottom: 1.25rem;
 }
 
 .service-tabs button {
