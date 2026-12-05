@@ -1119,6 +1119,27 @@ textarea {
   margin-bottom: 0.5rem;
 }
 
+.form-legal {
+  margin: 0.85rem 0 0;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: #94a3b8;
+}
+
+.form-legal a {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.form-legal--light {
+  color: var(--text-muted);
+}
+
+.form-legal--light a {
+  color: var(--emerald);
+}
+
 /* ——— Footer ——— */
 .site-footer {
   background: var(--navy);

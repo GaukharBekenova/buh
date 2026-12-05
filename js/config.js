@@ -16,10 +16,18 @@ window.SITE_CONFIG = {
   telegram: "",
   // TODO: укажите рабочий email
   email: "",
-  // TODO: укажите город (например «Астана»)
-  city: "",
+  city: "Астана",
   // TODO: укажите график (например «Пн–Пт, 09:00–18:00»)
   schedule: "",
+  // Реквизиты ИП (для документов / политики)
+  legalName: "ИП Бекенова Гаухар Забкеновна",
+  address: "Астана, пр. Шәкәрім Құдайбердіұлы, дом 24/1, кв/офис 144",
+  iin: "840713450350",
+  bank: 'АО "Kaspi Bank"',
+  kbe: "19",
+  bik: "CASPKZKA",
+  account: "KZ59722S000054742670",
+  privacyPdf: "assets/docs/politika-konfidencialnosti.pdf",
 
   // ——— О специалисте ———
   about: {
