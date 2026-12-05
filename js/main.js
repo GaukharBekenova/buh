@@ -71,12 +71,23 @@
       setHref("[data-config-href='telegram']", "https://t.me/" + cfg.telegram.replace(/^@/, ""));
     }
 
+    var igUser = String(cfg.instagram || "").replace(/^@/, "").trim();
+    var hasInstagram = Boolean(igUser);
+    showIf("[data-show='instagram']", hasInstagram);
+    if (hasInstagram) {
+      var igUrl = "https://www.instagram.com/" + igUser + "/";
+      setText("[data-config='instagram']", "@" + igUser);
+      setHref("[data-config-href='instagram']", igUrl);
+    }
+
     var hasEmail = Boolean(cfg.email);
     showIf("[data-show='email']", hasEmail);
     if (hasEmail) {
       setText("[data-config='email']", cfg.email);
       setHref("[data-config-href='email']", "mailto:" + cfg.email);
     }
+
+    renderNews();
 
     var hasCity = Boolean(cfg.city);
     showIf("[data-show='city']", hasCity);
@@ -140,6 +151,69 @@
         factsList.hidden = true;
       }
     }
+  }
+
+  function formatNewsDate(iso) {
+    if (!iso) return "";
+    var parts = String(iso).split("-");
+    if (parts.length < 3) return iso;
+    var months = [
+      "января",
+      "февраля",
+      "марта",
+      "апреля",
+      "мая",
+      "июня",
+      "июля",
+      "августа",
+      "сентября",
+      "октября",
+      "ноября",
+      "декабря"
+    ];
+    var day = parseInt(parts[2], 10);
+    var month = months[parseInt(parts[1], 10) - 1] || "";
+    return day + " " + month + " " + parts[0];
+  }
+
+  function renderNews() {
+    var feed = $("[data-config='newsFeed']");
+    if (!feed) return;
+    feed.innerHTML = "";
+    var posts = Array.isArray(cfg.news) ? cfg.news.filter(Boolean).slice(0, 3) : [];
+    if (!posts.length) {
+      feed.innerHTML =
+        '<p class="news-empty">Свежие публикации появятся здесь. Пока можно смотреть ленту в Instagram.</p>';
+      return;
+    }
+    posts.forEach(function (post, index) {
+      var href = post.url || (cfg.instagram ? "https://www.instagram.com/" + cfg.instagram + "/" : "#");
+      var imgBase = post.image || "";
+      var article = document.createElement("a");
+      article.className = "news-card reveal" + (index ? " reveal-delay-" + Math.min(index, 3) : "");
+      article.href = href;
+      article.target = "_blank";
+      article.rel = "noopener noreferrer";
+      article.innerHTML =
+        '<div class="news-card__media">' +
+        (imgBase
+          ? '<picture><source srcset="' +
+            imgBase +
+            '.webp" type="image/webp" /><img src="' +
+            imgBase +
+            '.jpg" alt="" width="720" height="1280" loading="lazy" /></picture>'
+          : "") +
+        '<span class="news-card__badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></span>' +
+        "</div>" +
+        '<div class="news-card__body">' +
+        (post.date ? '<time datetime="' + post.date + '">' + formatNewsDate(post.date) + "</time>" : "") +
+        "<p></p>" +
+        '<span class="news-card__more">Смотреть в Instagram</span>' +
+        "</div>";
+      var p = article.querySelector(".news-card__body p");
+      if (p) p.textContent = post.caption || "Публикация в Instagram";
+      feed.appendChild(article);
+    });
   }
 
   function headerOffset() {
