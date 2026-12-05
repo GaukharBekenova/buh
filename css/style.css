@@ -818,6 +818,14 @@ textarea {
   margin-top: 0.2rem;
 }
 
+.price-card__list {
+  flex: 1;
+  margin: 0 0 1.35rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
 .calc-box {
   background: var(--navy);
   color: #e2e8f0;
