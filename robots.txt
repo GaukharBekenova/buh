@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://iStepKz.github.io/tax-accounting-kz/sitemap.xml
+Sitemap: https://iStepKz.github.io/buh.bekenova/sitemap.xml

@@ -45,8 +45,8 @@ window.SITE_CONFIG = {
 
   // ——— SEO / публикация ———
   // После публикации обновите siteUrl на фактический адрес
-  siteUrl: "https://iStepKz.github.io/tax-accounting-kz/",
-  sitePath: "/tax-accounting-kz/",
+  siteUrl: "https://iStepKz.github.io/buh.bekenova/",
+  sitePath: "/buh.bekenova/",
   ogImage: "assets/images/hero.jpg",
 
   // ——— Новости (последние посты Instagram; обновляйте вручную) ———

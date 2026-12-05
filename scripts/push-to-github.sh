@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Requires: GH_TOKEN with repo scope for iStepKz
 set -euo pipefail
-REPO="iStepKz/tax-accounting-kz"
+REPO="iStepKz/buh.bekenova"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 
@@ -26,4 +26,4 @@ gh api -X POST "repos/${REPO}/pages" \
   -f "source[path]=/" 2>/dev/null \
   || echo "Enable Pages manually: Settings → Pages → Deploy from branch main / (root)"
 
-echo "Target URL: https://iStepKz.github.io/tax-accounting-kz/"
+echo "Target URL: https://iStepKz.github.io/buh.bekenova/"
