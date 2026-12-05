@@ -89,13 +89,37 @@
     var about = cfg.about || {};
     var bioEl = $("[data-config='aboutBio']");
     var noteEl = $("[data-about-placeholder]");
+    var introEl = $("[data-about-intro]");
+    var bioParagraphs = [];
+    if (Array.isArray(about.bio)) {
+      bioParagraphs = about.bio.map(function (p) {
+        return String(p || "").trim();
+      }).filter(Boolean);
+    } else if (about.bio) {
+      bioParagraphs = String(about.bio)
+        .split(/\n\s*\n/)
+        .map(function (p) {
+          return p.trim();
+        })
+        .filter(Boolean);
+    }
     if (bioEl) {
-      if (about.bio) {
-        bioEl.textContent = about.bio;
+      if (bioParagraphs.length) {
+        bioEl.hidden = false;
+        bioEl.innerHTML = "";
+        bioParagraphs.forEach(function (text, i) {
+          var p = document.createElement("p");
+          p.textContent = text;
+          if (i === 0) p.className = "about-bio-lead";
+          bioEl.appendChild(p);
+        });
         if (noteEl) noteEl.hidden = true;
+        if (introEl) introEl.hidden = true;
       } else {
         bioEl.hidden = true;
+        bioEl.innerHTML = "";
         if (noteEl) noteEl.hidden = false;
+        if (introEl) introEl.hidden = false;
       }
     }
 
