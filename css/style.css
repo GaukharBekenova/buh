@@ -1189,22 +1189,6 @@ textarea {
   gap: 0.5rem;
 }
 
-/* ——— Reviews ——— */
-.reviews-empty {
-  padding: 2.5rem 2rem;
-  border: 1px dashed var(--gray-mid);
-  border-radius: var(--radius);
-  text-align: center;
-  background: var(--white);
-}
-
-.reviews-empty p {
-  margin: 0;
-  color: var(--text-muted);
-  max-width: 28rem;
-  margin-inline: auto;
-}
-
 /* ——— FAQ ——— */
 .faq-list {
   max-width: 720px;
