@@ -1168,6 +1168,21 @@ textarea {
   color: #fff;
 }
 
+.contact-item__icon--tt {
+  background: #111;
+  color: #fff;
+}
+
+.contact-map-hint {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.85rem;
+}
+
+.contact-map-hint a {
+  font-weight: 600;
+}
+
 .footer-ig {
   display: inline-flex;
   align-items: center;

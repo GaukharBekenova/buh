@@ -80,11 +80,28 @@
       setHref("[data-config-href='instagram']", igUrl);
     }
 
+    var ttUser = String(cfg.tiktok || "").replace(/^@/, "").trim();
+    var hasTiktok = Boolean(ttUser);
+    showIf("[data-show='tiktok']", hasTiktok);
+    if (hasTiktok) {
+      var ttUrl = "https://www.tiktok.com/@" + ttUser;
+      setText("[data-config='tiktok']", "@" + ttUser);
+      setHref("[data-config-href='tiktok']", ttUrl);
+    }
+
     var hasEmail = Boolean(cfg.email);
     showIf("[data-show='email']", hasEmail);
     if (hasEmail) {
       setText("[data-config='email']", cfg.email);
       setHref("[data-config-href='email']", "mailto:" + cfg.email);
+    }
+
+    var officeAddress = String(cfg.officeAddress || "").trim();
+    var hasOffice = Boolean(officeAddress);
+    showIf("[data-show='officeAddress']", hasOffice);
+    if (hasOffice) {
+      setText("[data-config='officeAddress']", officeAddress);
+      if (cfg.mapUrl) setHref("[data-config-href='map']", cfg.mapUrl);
     }
 
     renderNews();
