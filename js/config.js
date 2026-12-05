@@ -12,8 +12,6 @@ window.SITE_CONFIG = {
   // ——— Контакты ———
   phone: "+77021644984",
   whatsapp: "+77021644984",
-  // TODO: укажите Telegram-username без @, например "gauhar_tax"
-  telegram: "",
   email: "Gaukhar8453@gmail.com",
   instagram: "gaukharzabkenkyzy",
   tiktok: "zabkenkyzygaukhar",
@@ -21,8 +19,6 @@ window.SITE_CONFIG = {
   officeAddress: "ул. Куйши Дина, дом 17, офис 614",
   mapUrl:
     "https://2gis.kz/astana/geo/70000001116021370?inv_by=4f9f99d3a2a14dd4bf4c561e67a96393&inv_ts=1796458168",
-  // TODO: укажите график (например «Пн–Пт, 09:00–18:00»)
-  schedule: "",
   // Реквизиты ИП (для документов / политики)
   legalName: "ИП Бекенова Гаухар Забкеновна",
   address: "Астана, пр. Шәкәрім Құдайбердіұлы, дом 24/1, кв/офис 144",

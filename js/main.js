@@ -64,13 +64,6 @@
       waLink("Здравствуйте! Хочу получить консультацию по бухгалтерским/налоговым вопросам.")
     );
 
-    var hasTelegram = Boolean(cfg.telegram);
-    showIf("[data-show='telegram']", hasTelegram);
-    if (hasTelegram) {
-      setText("[data-config='telegram']", "@" + cfg.telegram.replace(/^@/, ""));
-      setHref("[data-config-href='telegram']", "https://t.me/" + cfg.telegram.replace(/^@/, ""));
-    }
-
     var igUser = String(cfg.instagram || "").replace(/^@/, "").trim();
     var hasInstagram = Boolean(igUser);
     showIf("[data-show='instagram']", hasInstagram);
@@ -109,10 +102,6 @@
     var hasCity = Boolean(cfg.city);
     showIf("[data-show='city']", hasCity);
     if (hasCity) setText("[data-config='city']", cfg.city);
-
-    var hasSchedule = Boolean(cfg.schedule);
-    showIf("[data-show='schedule']", hasSchedule);
-    if (hasSchedule) setText("[data-config='schedule']", cfg.schedule);
 
     var about = cfg.about || {};
     var bioEl = $("[data-config='aboutBio']");
