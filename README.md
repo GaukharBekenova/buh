@@ -3,7 +3,7 @@
 Премиальный статический сайт бухгалтера и налогового консультанта (ИП / ТОО, Казахстан).  
 Стек: HTML5 · CSS3 · Vanilla JS · SVG. Без бэкенда и БД.
 
-Код удобно хранить в GitHub-репозитории `iStepKz/buh.bekenova`.  
+Код удобно хранить в GitHub-репозитории `GaukharBekenova/buh`.  
 **Рекомендуемый хостинг для коммерческого сайта услуг:** Cloudflare Pages или Netlify (см. ниже). GitHub Pages по ToS не предназначен для онлайн-бизнеса.
 
 ## Структура
@@ -52,7 +52,7 @@ python3 -m http.server 8080
 
 ## Рекомендуемая публикация (Cloudflare Pages)
 
-1. Создайте публичный репозиторий `iStepKz/buh.bekenova` и загрузите содержимое этой папки в ветку `main`.
+1. Создайте публичный репозиторий `GaukharBekenova/buh` и загрузите содержимое этой папки в ветку `main`.
 2. Откройте [Cloudflare Pages](https://pages.cloudflare.com/) → Create project → Connect to Git → выберите репозиторий.
 3. Build settings: **Framework preset = None**, **Build command** пусто, **Output directory** = `/` (корень).
 4. После деплоя скопируйте выданный URL (например `https://….pages.dev`).
@@ -70,7 +70,7 @@ python3 -m http.server 8080
 Если всё же включаете Pages для черновика:
 
 1. Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
-2. URL вида `https://iStepKz.github.io/buh.bekenova/`.
+2. URL вида `https://gaukharbekenova.github.io/buh/`.
 3. SEO-поля в репозитории уже настроены под этот URL — смените их при переезде на другой хост.
 
 ## Как править и обновлять
