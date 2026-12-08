@@ -209,10 +209,11 @@
       "news.more": "Смотреть в Instagram",
       "news.fallback": "Публикация в Instagram",
       "news.0":
-        "Утро, пора на работу, а у ребёнка температура. В сезон простуд у родителей часто возникает вопрос: можно ли взять больничный, если сыну или дочке уже 15 лет?",
+        "Налоговый календарь на декабрь 2026 года. Сохраните, чтобы не пропустить сроки по ИПН, ФНО и соцплатежам.",
       "news.1":
-        "В 1С всё сходилось. Почему я перепроверила каждое списание? Счета закрыты, накладные на месте — разбор перед годовым отчётом на ОУР.",
-      "news.2": "Всем хороших выходных! Будни бухгалтера — с юмором и по делу.",
+        "Купили авто за 8 млн ₸, продали за 9 млн ₸. Сколько налога заплатите? Пример для личной машины на учёте РК.",
+      "news.2":
+        "Перешли на ОУР в 2026 году? Декабрь — время проверить, сколько денег остаётся бизнесу на общеустановленном режиме.",
       "month.1": "января",
       "month.2": "февраля",
       "month.3": "марта",
@@ -451,10 +452,11 @@
       "news.more": "View on Instagram",
       "news.fallback": "Instagram post",
       "news.0":
-        "Morning, time for work — and the child has a fever. During cold season parents often ask: can you take sick leave if your son or daughter is already 15?",
+        "December 2026 tax calendar. Save it so you don’t miss IPN, tax return, and social payment deadlines.",
       "news.1":
-        "Everything matched in 1C. Why did I double-check every write-off? Accounts closed, invoices in place — a review before the year-end report under the general regime.",
-      "news.2": "Have a great weekend! An accountant’s weekdays — with humor and to the point.",
+        "Bought a car for 8M ₸, sold for 9M ₸. How much tax will you pay? An example for a personal car registered in Kazakhstan.",
+      "news.2":
+        "Switched to the general tax regime in 2026? December is the time to check how much money your business keeps under GTR.",
       "month.1": "January",
       "month.2": "February",
       "month.3": "March",
@@ -693,10 +695,11 @@
       "news.more": "Instagram-да қарау",
       "news.fallback": "Instagram жарияланымы",
       "news.0":
-        "Таңертең, жұмысқа шығу уақыты, ал баланың температурасы бар. Суық тию маусымында ата-аналар жиі сұрайды: ұлына немесе қызына 15 жас толса, ауруханалық алуға бола ма?",
+        "2026 жылғы желтоқсанның салық күнтізбесі. ИПН, ФНО және әлеуметтік төлем мерзімдерін өткізіп алмау үшін сақтап қойыңыз.",
       "news.1":
-        "1С-те бәрі сәйкес келді. Неге әрбір есептен шығаруды қайта тексердім? Шоттар жабық, жүкқұжаттар орнында — жалпыға бірдей режимдегі жылдық есеп алдындағы талдау.",
-      "news.2": "Баршаңызға жақсы демалыс! Бухгалтердің күнделігі — әзілмен әрі іске қарай.",
+        "Автоны 8 млн ₸-ге сатып алып, 9 млн ₸-ге саттыңыз. Қанша салық төлейсіз? ҚР есебіндегі жеке авто мысалы.",
+      "news.2":
+        "2026 жылы жалпыға бірдей режимге өттіңіз бе? Желтоқсан — бизнесте қанша ақша қалатынын тексеретін уақыт.",
       "month.1": "қаңтар",
       "month.2": "ақпан",
       "month.3": "наурыз",

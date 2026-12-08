@@ -52,27 +52,28 @@ window.SITE_CONFIG = {
   // ——— Новости (последние посты Instagram; обновляйте вручную) ———
   news: [
     {
-      id: "DgihUDHRU_H",
-      url: "https://www.instagram.com/reel/DgihUDHRU_H/",
-      date: "2026-12-04",
-      image: "assets/images/news/DgihUDHRU_H",
+      id: "DgonQhYoZsP",
+      url: "https://www.instagram.com/p/DgonQhYoZsP/",
+      date: "2026-12-07",
+      image: "assets/images/news/DgonQhYoZsP",
       caption:
-        "Утро, пора на работу, а у ребёнка температура. В сезон простуд у родителей часто возникает вопрос: можно ли взять больничный, если сыну или дочке уже 15 лет?"
+        "Налоговый календарь на декабрь 2026 года. Сохраните, чтобы не пропустить сроки по ИПН, ФНО и соцплатежам."
     },
     {
-      id: "DgiXjf2xXr9",
-      url: "https://www.instagram.com/reel/DgiXjf2xXr9/",
-      date: "2026-12-04",
-      image: "assets/images/news/DgiXjf2xXr9",
+      id: "Dgnb1IxRLUE",
+      url: "https://www.instagram.com/p/Dgnb1IxRLUE/",
+      date: "2026-12-06",
+      image: "assets/images/news/Dgnb1IxRLUE",
       caption:
-        "В 1С всё сходилось. Почему я перепроверила каждое списание? Счета закрыты, накладные на месте — разбор перед годовым отчётом на ОУР."
+        "Купили авто за 8 млн ₸, продали за 9 млн ₸. Сколько налога заплатите? Пример для личной машины на учёте РК."
     },
     {
-      id: "Dgh62-Ex-R4",
-      url: "https://www.instagram.com/reel/Dgh62-Ex-R4/",
-      date: "2026-12-04",
-      image: "assets/images/news/Dgh62-Ex-R4",
-      caption: "Всем хороших выходных! Будни бухгалтера — с юмором и по делу."
+      id: "Dgmi8_9CK4b",
+      url: "https://www.instagram.com/p/Dgmi8_9CK4b/",
+      date: "2026-12-06",
+      image: "assets/images/news/Dgmi8_9CK4b",
+      caption:
+        "Перешли на ОУР в 2026 году? Декабрь — время проверить, сколько денег остаётся бизнесу на общеустановленном режиме."
     }
   ],
 
