@@ -152,9 +152,9 @@
         "Восстановление учёта, подготовка отчёта, налоговая консультация, консультация по 1С, ликвидация, сдача отчёта, ЭАВР, ЭСФ, накладная, СНТ",
       "price.once.cta": "от 10 000 тг",
 
-      "calc.title": "Рассчитать стоимость",
+      "calc.title": "Получите консультацию",
       "calc.lead":
-        "Заполните короткую форму — сообщение откроется в WhatsApp с вашими данными. Без серверной отправки.",
+        "Заполните короткую форму. Сообщение откроется в WhatsApp с вашими данными, далее ожидайте обратной связи.",
       "calc.waTitle": "Запрос расчёта стоимости с сайта",
       "calc.name": "Имя",
       "calc.name.ph": "Как к вам обращаться",
@@ -397,9 +397,9 @@
         "Books restoration, report preparation, tax consultation, 1C consultation, liquidation, filing a report, e-AVR, e-invoice, consignment note, SNT",
       "price.once.cta": "from 10,000 KZT",
 
-      "calc.title": "Get a quote",
+      "calc.title": "Get a consultation",
       "calc.lead":
-        "Fill in a short form — a WhatsApp message opens with your details. No server-side submit.",
+        "Fill in a short form. A WhatsApp message will open with your details; then wait for a reply.",
       "calc.waTitle": "Quote request from the website",
       "calc.name": "Name",
       "calc.name.ph": "How should we address you",
@@ -642,9 +642,9 @@
         "Есепті қалпына келтіру, есеп дайындау, салық консультациясы, 1С бойынша консультация, жою, есеп тапсыру, ЭАВР, ЭСФ, жүкқұжат, СНТ",
       "price.once.cta": "10 000 тг-ден",
 
-      "calc.title": "Құнын есептеу",
+      "calc.title": "Консультация алыңыз",
       "calc.lead":
-        "Қысқа нысанды толтырыңыз — WhatsApp-та деректеріңізбен хабарлама ашылады. Серверлік жіберусіз.",
+        "Қысқа нысанды толтырыңыз. WhatsApp-та деректеріңізбен хабарлама ашылады, әрі қарай жауапты күтіңіз.",
       "calc.waTitle": "Сайттан құн есептеу сұрауы",
       "calc.name": "Аты",
       "calc.name.ph": "Сізге қалай жүгінейік",
