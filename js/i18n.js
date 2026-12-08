@@ -24,6 +24,7 @@
 
       "skip": "Перейти к содержанию",
       "logo.aria": "На главную",
+      "logo.name": "Бекенова Г. З.",
       "logo.tag": "Бухгалтер · Казахстан",
       "menu.open": "Открыть меню",
       "menu.close": "Закрыть меню",
@@ -36,6 +37,7 @@
       "nav.calc": "Рассчитать стоимость",
 
       "hero.aria": "Главный экран",
+      "config.fullName": "Бекенова Гаухар Забкеновна",
       "config.role": "Бухгалтер для ИП и ТОО | Налоговый консультант",
       "config.tagline": "Прозрачный учёт и налоговая поддержка для бизнеса в Астане и по Казахстану",
       "hero.cta.consult": "Получить консультацию",
@@ -255,18 +257,19 @@
 
     en: {
       "meta.title":
-        "Bekenova Gaukhar Zabkenovna — accountant in Astana | tax consultant Kazakhstan",
+        "Gaukhar Bekenova — accountant in Astana | tax consultant Kazakhstan",
       "meta.description":
         "Accountant in Astana and tax consultant in Kazakhstan for SP and LLP: bookkeeping, reporting, accounting outsourcing. In Astana and online.",
       "meta.keywords":
         "accountant Astana, tax consultant Kazakhstan, SP accountant, LLP accountant, accounting outsourcing Astana",
       "meta.ogTitle":
-        "Bekenova Gaukhar Zabkenovna — accountant in Astana | tax consultant",
+        "Gaukhar Bekenova — accountant in Astana | tax consultant",
       "meta.ogDescription":
         "Accounting and tax consulting for SP and LLP in Astana and across Kazakhstan.",
 
       "skip": "Skip to content",
       "logo.aria": "Back to top",
+      "logo.name": "G. Bekenova",
       "logo.tag": "Accountant · Kazakhstan",
       "menu.open": "Open menu",
       "menu.close": "Close menu",
@@ -279,6 +282,7 @@
       "nav.calc": "Get a quote",
 
       "hero.aria": "Hero",
+      "config.fullName": "Gaukhar Bekenova",
       "config.role": "Accountant for SP & LLP | Tax consultant",
       "config.tagline": "Clear accounting and tax support for business in Astana and across Kazakhstan",
       "hero.cta.consult": "Get a consultation",
@@ -290,7 +294,7 @@
       "about.eyebrow": "About",
       "about.title": "A reliable partner for accounting and taxes",
       "about.intro":
-        "My name is <strong>Bekenova Gaukhar Zabkenovna</strong>. I am an accountant and tax consultant in Astana: I help SP and LLP businesses in Kazakhstan keep the books, file reports, and navigate taxes.",
+        "My name is <strong>Gaukhar Bekenova</strong>. I am an accountant and tax consultant in Astana: I help SP and LLP businesses in Kazakhstan keep the books, file reports, and navigate taxes.",
       "about.placeholder":
         "The About section is ready to fill in: add your real bio, experience, education, and certificates in <code>js/config.js</code> — the site stays honest without invented details.",
       "about.cta.contact": "Contact",
@@ -510,6 +514,7 @@
 
       "skip": "Мазмұнға өту",
       "logo.aria": "Басты бетке",
+      "logo.name": "Бекенова Г. З.",
       "logo.tag": "Бухгалтер · Қазақстан",
       "menu.open": "Мәзірді ашу",
       "menu.close": "Мәзірді жабу",
@@ -522,6 +527,7 @@
       "nav.calc": "Құнын есептеу",
 
       "hero.aria": "Басты экран",
+      "config.fullName": "Бекенова Гаухар Забкеновна",
       "config.role": "ЖК және ЖШС бухгалтері | Салық кеңесшісі",
       "config.tagline": "Астанадағы және бүкіл Қазақстандағы бизнес үшін ашық есеп және салықтық қолдау",
       "hero.cta.consult": "Консультация алу",
@@ -854,8 +860,11 @@
     var data = {
       "@context": "https://schema.org",
       "@type": ["AccountingService", "ProfessionalService", "LocalBusiness"],
-      name: cfg.fullName || "Бекенова Гаухар Забкеновна",
-      alternateName: cfg.shortName || "Гаухар Бекенова",
+      name: t("config.fullName") || cfg.fullName || "Бекенова Гаухар Забкеновна",
+      alternateName:
+        current === "en"
+          ? t("logo.name") || "G. Bekenova"
+          : cfg.shortName || "Гаухар Бекенова",
       description: desc,
       url: langUrl(current),
       image: siteBaseUrl() + "assets/images/hero.jpg",
@@ -875,7 +884,7 @@
       priceRange: t("price.onRequest") || "По запросу",
       founder: {
         "@type": "Person",
-        name: cfg.fullName || "Бекенова Гаухар Забкеновна",
+        name: t("config.fullName") || cfg.fullName || "Бекенова Гаухар Забкеновна",
         jobTitle: job
       },
       sameAs: []

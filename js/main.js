@@ -50,7 +50,10 @@
 
   /* ——— Bind config to DOM ——— */
   function applyConfig() {
-    if (cfg.fullName) setText("[data-config='fullName']", cfg.fullName);
+    setText(
+      "[data-config='fullName']",
+      t("config.fullName") || cfg.fullName || ""
+    );
     if (cfg.shortName) setText("[data-config='shortName']", cfg.shortName);
     setText("[data-config='role']", t("config.role") || cfg.role || "");
     setText("[data-config='tagline']", t("config.tagline") || cfg.tagline || "");
