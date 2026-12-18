@@ -14,13 +14,13 @@
       "meta.title":
         "Бекенова Гаухар Забкеновна — бухгалтер для ИП и ТОО в Астане",
       "meta.description":
-        "Бухгалтер и налоговый консультант в Астане: учёт, отчётность и налоги для ИП и ТОО. Приём в Астане и онлайн по Казахстану.",
+        "Бухгалтер и налоговый консультант в Астане: учёт и отчётность для ИП и ТОО.",
       "meta.keywords":
         "бухгалтер Астана, налоговый консультант, бухгалтер ИП, бухгалтер ТОО, учёт, отчётность, Казахстан",
       "meta.ogTitle":
         "Бекенова Гаухар Забкеновна — бухгалтер для ИП и ТОО в Астане",
       "meta.ogDescription":
-        "Бухгалтер и налоговый консультант в Астане: учёт, отчётность и налоги для ИП и ТОО. Приём в Астане и онлайн по Казахстану.",
+        "Бухгалтер и налоговый консультант в Астане: учёт и отчётность для ИП и ТОО.",
 
       "skip": "Перейти к содержанию",
       "logo.aria": "На главную",
@@ -50,8 +50,6 @@
       "about.title": "Надёжный партнёр по учёту и налогам",
       "about.intro":
         "Меня зовут <strong>Бекенова Гаухар Забкеновна</strong>. Я бухгалтер и налоговый консультант в Астане: помогаю ИП и ТОО в Казахстане вести учёт, сдавать отчётность и разбираться в налогах.",
-      "about.placeholder":
-        "Раздел «Обо мне» готов к заполнению: добавьте в <code>js/config.js</code> реальный текст о себе, опыт, образование и сертификаты — без выдуманных данных сайт останется честным.",
       "about.cta.contact": "Связаться",
       "about.cta.calc": "Рассчитать стоимость",
       "about.bio.0":
@@ -246,7 +244,7 @@
       "footer.blurb":
         "Бухгалтер в Астане и налоговый консультант в Казахстане — учёт и налоги для ИП и ТОО.",
       "seo.geo":
-        "Приём в Астане и онлайн по Казахстану: учёт, отчётность и налоговые консультации.",
+        "Бухгалтер и налоговый консультант в Астане: учёт и отчётность для ИП и ТОО.",
       "footer.sections": "Разделы",
       "footer.docs": "Документы",
       "footer.privacy": "Политика конфиденциальности",
@@ -259,13 +257,13 @@
       "meta.title":
         "Gaukhar Bekenova — accountant for SP and LLP in Astana",
       "meta.description":
-        "Accountant and tax consultant in Astana: bookkeeping, reporting, and taxes for SP and LLP. Meetings in Astana and online across Kazakhstan.",
+        "Accountant and tax consultant in Astana: bookkeeping and reporting for SP and LLP.",
       "meta.keywords":
         "accountant Astana, tax consultant Kazakhstan, SP accountant, LLP accountant, bookkeeping, reporting",
       "meta.ogTitle":
         "Gaukhar Bekenova — accountant for SP and LLP in Astana",
       "meta.ogDescription":
-        "Accountant and tax consultant in Astana: bookkeeping, reporting, and taxes for SP and LLP. Meetings in Astana and online across Kazakhstan.",
+        "Accountant and tax consultant in Astana: bookkeeping and reporting for SP and LLP.",
 
       "skip": "Skip to content",
       "logo.aria": "Back to top",
@@ -295,8 +293,6 @@
       "about.title": "A reliable partner for accounting and taxes",
       "about.intro":
         "My name is <strong>Gaukhar Bekenova</strong>. I am an accountant and tax consultant in Astana: I help SP and LLP businesses in Kazakhstan keep the books, file reports, and navigate taxes.",
-      "about.placeholder":
-        "The About section is ready to fill in: add your real bio, experience, education, and certificates in <code>js/config.js</code> — the site stays honest without invented details.",
       "about.cta.contact": "Contact",
       "about.cta.calc": "Get a quote",
       "about.bio.0":
@@ -491,7 +487,7 @@
       "footer.blurb":
         "Accountant in Astana and tax consultant in Kazakhstan — accounting and taxes for SP and LLP.",
       "seo.geo":
-        "Meetings in Astana and online across Kazakhstan: bookkeeping, reporting, and tax advice.",
+        "Accountant and tax consultant in Astana: bookkeeping and reporting for SP and LLP.",
       "footer.sections": "Sections",
       "footer.docs": "Documents",
       "footer.privacy": "Privacy policy",
@@ -504,13 +500,13 @@
       "meta.title":
         "Бекенова Гаухар Забкеновна — Астанадағы ЖК және ЖШС бухгалтері",
       "meta.description":
-        "Астанадағы бухгалтер және салық кеңесшісі: ЖК мен ЖШС үшін есеп, есептілік және салықтар. Астанада қабылдау және Қазақстан бойынша онлайн.",
+        "Астанадағы бухгалтер және салық кеңесшісі: ЖК мен ЖШС үшін есеп және есептілік.",
       "meta.keywords":
         "бухгалтер Астана, салық кеңесшісі, ЖК бухгалтер, ЖШС бухгалтер, есеп, есептілік, Қазақстан",
       "meta.ogTitle":
         "Бекенова Гаухар Забкеновна — Астанадағы ЖК және ЖШС бухгалтері",
       "meta.ogDescription":
-        "Астанадағы бухгалтер және салық кеңесшісі: ЖК мен ЖШС үшін есеп, есептілік және салықтар. Астанада қабылдау және Қазақстан бойынша онлайн.",
+        "Астанадағы бухгалтер және салық кеңесшісі: ЖК мен ЖШС үшін есеп және есептілік.",
 
       "skip": "Мазмұнға өту",
       "logo.aria": "Басты бетке",
@@ -540,8 +536,6 @@
       "about.title": "Есеп пен салық бойынша сенімді серіктес",
       "about.intro":
         "Менің атым <strong>Бекенова Гаухар Забкеновна</strong>. Мен Астанадағы бухгалтер және салық кеңесшісімін: Қазақстандағы ЖК мен ЖШС-ке есеп жүргізуге, есептілікті тапсыруға және салықтарды түсінуге көмектесемін.",
-      "about.placeholder":
-        "«Мен туралы» бөлімі толтыруға дайын: <code>js/config.js</code> файлына өзіңіз туралы нақты мәтін, тәжірибе, білім және сертификаттарды қосыңыз — ойдан шығарылған дерексіз сайт шынайы болып қалады.",
       "about.cta.contact": "Байланысу",
       "about.cta.calc": "Құнын есептеу",
       "about.bio.0":
@@ -736,7 +730,7 @@
       "footer.blurb":
         "Астанадағы бухгалтер және Қазақстандағы салық кеңесшісі — ЖК мен ЖШС үшін есеп пен салықтар.",
       "seo.geo":
-        "Астанада қабылдау және Қазақстан бойынша онлайн: есеп, есептілік және салық кеңесі.",
+        "Астанадағы бухгалтер және салық кеңесшісі: ЖК мен ЖШС үшін есеп және есептілік.",
       "footer.sections": "Бөлімдер",
       "footer.docs": "Құжаттар",
       "footer.privacy": "Құпиялылық саясаты",

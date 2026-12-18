@@ -143,12 +143,12 @@
           if (idx === 0) p.className = "about-bio-lead";
           bioEl.appendChild(p);
         });
-        if (noteEl) noteEl.hidden = true;
+        if (noteEl) noteEl.remove();
         if (introEl) introEl.hidden = true;
       } else {
         bioEl.hidden = true;
         bioEl.innerHTML = "";
-        if (noteEl) noteEl.hidden = false;
+        if (noteEl) noteEl.remove();
         if (introEl) introEl.hidden = false;
       }
     }
