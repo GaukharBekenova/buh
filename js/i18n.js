@@ -12,15 +12,15 @@
   var dict = {
     ru: {
       "meta.title":
-        "Бекенова Гаухар Забкеновна — бухгалтер в Астане | налоговый консультант Казахстан",
+        "Бекенова Гаухар Забкеновна — бухгалтер для ИП и ТОО в Астане",
       "meta.description":
-        "Бухгалтер в Астане и налоговый консультант в Казахстане для ИП и ТОО: учёт, отчётность, аутсорсинг бухгалтерии. Онлайн и в Астане.",
+        "Бухгалтер и налоговый консультант в Астане: учёт, отчётность и налоги для ИП и ТОО. Приём в Астане и онлайн по Казахстану.",
       "meta.keywords":
-        "бухгалтер Астана, налоговый консультант Казахстан, бухгалтер ИП, бухгалтер ТОО, аутсорсинг бухгалтерии, налоги Астана",
+        "бухгалтер Астана, налоговый консультант, бухгалтер ИП, бухгалтер ТОО, учёт, отчётность, Казахстан",
       "meta.ogTitle":
-        "Бекенова Гаухар Забкеновна — бухгалтер в Астане | налоговый консультант",
+        "Бекенова Гаухар Забкеновна — бухгалтер для ИП и ТОО в Астане",
       "meta.ogDescription":
-        "Бухгалтерский учёт и налоговое консультирование для ИП и ТОО в Астане и по Казахстану.",
+        "Бухгалтер и налоговый консультант в Астане: учёт, отчётность и налоги для ИП и ТОО. Приём в Астане и онлайн по Казахстану.",
 
       "skip": "Перейти к содержанию",
       "logo.aria": "На главную",
@@ -64,8 +64,8 @@
       "about.fact.3": "IT, сельское хозяйство, образование, ЧСИ, Astana Hub",
 
       "services.eyebrow": "Услуги",
-      "services.title": "Бухгалтерия для ИП и ТОО",
-      "services.lead": "Выберите форму бизнеса — список услуг подстроится под ваши задачи.",
+      "services.title": "Учёт и отчётность для ИП и ТОО",
+      "services.lead": "Выберите ИП или ТОО — ниже услуги по учёту, отчётности и налогам.",
       "services.tabs.aria": "Тип бизнеса",
       "services.tab.ip": "Для ИП",
       "services.tab.too": "Для ТОО",
@@ -105,9 +105,9 @@
         "Восстановление бухгалтерского и налогового учёта за прошлые периоды, исправление и досдача отчётности.",
 
       "tax.eyebrow": "Налоговое консультирование",
-      "tax.title": "Разбираем сложные вопросы спокойно и по делу",
+      "tax.title": "Налоговые вопросы для ИП и ТОО — спокойно и по делу",
       "tax.lead":
-        "Консультации по налогам для предпринимателей и компаний в Казахстане — с фокусом на понятные шаги.",
+        "Консультации налогового консультанта для бизнеса в Астане и по Казахстану — с фокусом на понятные шаги.",
       "tax.1.title": "Выбор налогового режима",
       "tax.1.desc": "Помощь в понимании режимов для ИП и ТОО и последствий выбора.",
       "tax.2.title": "Сделки и документы",
@@ -232,7 +232,7 @@
       "contact.eyebrow": "Контакты",
       "contact.title": "Напишите — отвечу в WhatsApp",
       "contact.lead":
-        "Коротко опишите задачу. Пустые поля в настройках скрыты, пока вы их не заполните.",
+        "Напишите в WhatsApp: коротко опишите задачу по учёту, отчётности или налогам для ИП или ТОО в Астане.",
       "contact.phone": "WhatsApp / телефон",
       "contact.email": "Email",
       "contact.address": "Адрес · 2ГИС",
@@ -246,7 +246,7 @@
       "footer.blurb":
         "Бухгалтер в Астане и налоговый консультант в Казахстане — учёт и налоги для ИП и ТОО.",
       "seo.geo":
-        "Бухгалтерские услуги в Астане · налоговый консультант Казахстан · онлайн по РК",
+        "Приём в Астане и онлайн по Казахстану: учёт, отчётность и налоговые консультации.",
       "footer.sections": "Разделы",
       "footer.docs": "Документы",
       "footer.privacy": "Политика конфиденциальности",
@@ -257,15 +257,15 @@
 
     en: {
       "meta.title":
-        "Gaukhar Bekenova — accountant in Astana | tax consultant Kazakhstan",
+        "Gaukhar Bekenova — accountant for SP and LLP in Astana",
       "meta.description":
-        "Accountant in Astana and tax consultant in Kazakhstan for SP and LLP: bookkeeping, reporting, accounting outsourcing. In Astana and online.",
+        "Accountant and tax consultant in Astana: bookkeeping, reporting, and taxes for SP and LLP. Meetings in Astana and online across Kazakhstan.",
       "meta.keywords":
-        "accountant Astana, tax consultant Kazakhstan, SP accountant, LLP accountant, accounting outsourcing Astana",
+        "accountant Astana, tax consultant Kazakhstan, SP accountant, LLP accountant, bookkeeping, reporting",
       "meta.ogTitle":
-        "Gaukhar Bekenova — accountant in Astana | tax consultant",
+        "Gaukhar Bekenova — accountant for SP and LLP in Astana",
       "meta.ogDescription":
-        "Accounting and tax consulting for SP and LLP in Astana and across Kazakhstan.",
+        "Accountant and tax consultant in Astana: bookkeeping, reporting, and taxes for SP and LLP. Meetings in Astana and online across Kazakhstan.",
 
       "skip": "Skip to content",
       "logo.aria": "Back to top",
@@ -309,8 +309,8 @@
       "about.fact.3": "IT, agriculture, education, private bailiffs, Astana Hub",
 
       "services.eyebrow": "Services",
-      "services.title": "Accounting for SP and LLP",
-      "services.lead": "Choose your business form — the service list adapts to your needs.",
+      "services.title": "Bookkeeping and reporting for SP and LLP",
+      "services.lead": "Choose SP or LLP — accounting, reporting, and tax services for that form of business.",
       "services.tabs.aria": "Business type",
       "services.tab.ip": "For SP",
       "services.tab.too": "For LLP",
@@ -350,9 +350,9 @@
         "Restoring accounting and tax records for past periods, correcting and refiling reports.",
 
       "tax.eyebrow": "Tax consulting",
-      "tax.title": "We unpack complex questions calmly and to the point",
+      "tax.title": "Tax questions for SP and LLP — calm and to the point",
       "tax.lead":
-        "Tax advice for entrepreneurs and companies in Kazakhstan — focused on clear next steps.",
+        "Tax consulting for businesses in Astana and across Kazakhstan — focused on clear next steps.",
       "tax.1.title": "Choosing a tax regime",
       "tax.1.desc": "Help understanding SP and LLP regimes and the consequences of the choice.",
       "tax.2.title": "Deals and documents",
@@ -477,7 +477,7 @@
       "contact.eyebrow": "Contacts",
       "contact.title": "Message me — I’ll reply on WhatsApp",
       "contact.lead":
-        "Briefly describe the task. Empty fields stay hidden until you fill them in settings.",
+        "Write on WhatsApp: briefly describe a bookkeeping, reporting, or tax task for an SP or LLP in Astana.",
       "contact.phone": "WhatsApp / phone",
       "contact.email": "Email",
       "contact.address": "Address · 2GIS",
@@ -491,7 +491,7 @@
       "footer.blurb":
         "Accountant in Astana and tax consultant in Kazakhstan — accounting and taxes for SP and LLP.",
       "seo.geo":
-        "Accounting services in Astana · tax consultant Kazakhstan · online across the RK",
+        "Meetings in Astana and online across Kazakhstan: bookkeeping, reporting, and tax advice.",
       "footer.sections": "Sections",
       "footer.docs": "Documents",
       "footer.privacy": "Privacy policy",
@@ -502,15 +502,15 @@
 
     kk: {
       "meta.title":
-        "Бекенова Гаухар Забкеновна — Астанадағы бухгалтер | Қазақстандағы салық кеңесшісі",
+        "Бекенова Гаухар Забкеновна — Астанадағы ЖК және ЖШС бухгалтері",
       "meta.description":
-        "Астанадағы бухгалтер және Қазақстандағы салық кеңесшісі: ЖК мен ЖШС үшін есеп, есептілік, бухгалтерия аутсорсингі. Астанада және онлайн.",
+        "Астанадағы бухгалтер және салық кеңесшісі: ЖК мен ЖШС үшін есеп, есептілік және салықтар. Астанада қабылдау және Қазақстан бойынша онлайн.",
       "meta.keywords":
-        "бухгалтер Астана, салық кеңесшісі Қазақстан, ЖК бухгалтер, ЖШС бухгалтер, бухгалтерия аутсорсингі Астана",
+        "бухгалтер Астана, салық кеңесшісі, ЖК бухгалтер, ЖШС бухгалтер, есеп, есептілік, Қазақстан",
       "meta.ogTitle":
-        "Бекенова Гаухар Забкеновна — Астанадағы бухгалтер | салық кеңесшісі",
+        "Бекенова Гаухар Забкеновна — Астанадағы ЖК және ЖШС бухгалтері",
       "meta.ogDescription":
-        "Астана мен Қазақстан бойынша ЖК мен ЖШС үшін бухгалтерлік есеп және салықтық кеңес.",
+        "Астанадағы бухгалтер және салық кеңесшісі: ЖК мен ЖШС үшін есеп, есептілік және салықтар. Астанада қабылдау және Қазақстан бойынша онлайн.",
 
       "skip": "Мазмұнға өту",
       "logo.aria": "Басты бетке",
@@ -554,8 +554,8 @@
       "about.fact.3": "IT, ауыл шаруашылығы, білім, ЖСИ, Astana Hub",
 
       "services.eyebrow": "Қызметтер",
-      "services.title": "ЖК және ЖШС үшін бухгалтерия",
-      "services.lead": "Бизнес нысанын таңдаңыз — қызметтер тізімі міндеттеріңізге бейімделеді.",
+      "services.title": "ЖК және ЖШС үшін есеп пен есептілік",
+      "services.lead": "ЖК немесе ЖШС таңдаңыз — төменде есеп, есептілік және салық қызметтері.",
       "services.tabs.aria": "Бизнес түрі",
       "services.tab.ip": "ЖК үшін",
       "services.tab.too": "ЖШС үшін",
@@ -595,9 +595,9 @@
         "Өткен кезеңдер бойынша бухгалтерлік және салықтық есепті қалпына келтіру, есептілікті түзету және қайта тапсыру.",
 
       "tax.eyebrow": "Салықтық кеңес",
-      "tax.title": "Күрделі мәселелерді байсалды әрі нақты талдаймыз",
+      "tax.title": "ЖК және ЖШС салық мәселелері — байсалды әрі нақты",
       "tax.lead":
-        "Қазақстандағы кәсіпкерлер мен компанияларға салық бойынша кеңес — түсінікті қадамдарға назар аудара отырып.",
+        "Астанадағы және Қазақстандағы бизнеске салық кеңесшісінің консультациясы — түсінікті қадамдарға назар аудара отырып.",
       "tax.1.title": "Салық режимін таңдау",
       "tax.1.desc": "ЖК мен ЖШС режимдерін және таңдау салдарларын түсінуге көмек.",
       "tax.2.title": "Мәмілелер мен құжаттар",
@@ -722,7 +722,7 @@
       "contact.eyebrow": "Байланыс",
       "contact.title": "Жазыңыз — WhatsApp-та жауап беремін",
       "contact.lead":
-        "Міндетті қысқаша сипаттаңыз. Бос өрістер толтырылғанша жасырылады.",
+        "WhatsApp-қа жазыңыз: Астанадағы ЖК немесе ЖШС үшін есеп, есептілік немесе салық міндетін қысқаша сипаттаңыз.",
       "contact.phone": "WhatsApp / телефон",
       "contact.email": "Email",
       "contact.address": "Мекенжай · 2ГИС",
@@ -736,7 +736,7 @@
       "footer.blurb":
         "Астанадағы бухгалтер және Қазақстандағы салық кеңесшісі — ЖК мен ЖШС үшін есеп пен салықтар.",
       "seo.geo":
-        "Астанадағы бухгалтерлік қызметтер · Қазақстандағы салық кеңесшісі · ҚР бойынша онлайн",
+        "Астанада қабылдау және Қазақстан бойынша онлайн: есеп, есептілік және салық кеңесі.",
       "footer.sections": "Бөлімдер",
       "footer.docs": "Құжаттар",
       "footer.privacy": "Құпиялылық саясаты",
@@ -857,6 +857,12 @@
         : current === "kk"
           ? "Бухгалтер / салық кеңесшісі"
           : "Бухгалтер / налоговый консультант";
+    var serviceType =
+      current === "en"
+        ? "Accounting and tax consulting"
+        : current === "kk"
+          ? "Бухгалтерлік есеп және салықтық кеңес"
+          : "Бухгалтерский учёт и налоговое консультирование";
     var data = {
       "@context": "https://schema.org",
       "@type": ["AccountingService", "ProfessionalService", "LocalBusiness"],
@@ -870,10 +876,13 @@
       image: siteBaseUrl() + "assets/images/hero.jpg",
       telephone: cfg.phone || "+77021644984",
       email: cfg.email || "Gaukhar8453@gmail.com",
+      inLanguage: current === "kk" ? "kk" : current,
+      serviceType: serviceType,
+      hasMap: cfg.mapUrl || "",
       address: {
         "@type": "PostalAddress",
         streetAddress: cfg.officeAddress || "ул. Куйши Дина, дом 17, офис 614",
-        addressLocality: cfg.city || "Astana",
+        addressLocality: t("config.city") || cfg.city || "Астана",
         addressCountry: "KZ"
       },
       areaServed: [
@@ -894,6 +903,7 @@
     if (ig) data.sameAs.push("https://www.instagram.com/" + ig + "/");
     if (tt) data.sameAs.push("https://www.tiktok.com/@" + tt);
     if (!data.sameAs.length) delete data.sameAs;
+    if (!data.hasMap) delete data.hasMap;
     el.textContent = JSON.stringify(data);
   }
 
