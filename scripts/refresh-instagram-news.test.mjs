@@ -92,8 +92,8 @@ test("config and i18n rewrites keep three language captions", () => {
   const current = extractI18nNews(i18nSource);
   assert.equal(config.news.length, 3);
   assert.equal(current.ru.length, 3);
-  assert.equal(current.en[0].includes("December 2026"), true);
-  assert.equal(current.kk[0].includes("желтоқсан"), true);
+  assert.equal(current.en[0].includes("annual paid leave"), true);
+  assert.equal(current.kk[0].includes("демалыс"), true);
 
   const rewrittenConfig = replaceConfigNews(configSource, config.news.map((post, index) => ({
     id: post.id,
@@ -123,7 +123,7 @@ test("client scripts do not contain an Instagram access token", () => {
 
 test("temp conversion tools exist for workflow images", () => {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "ig-news-test-"));
-  const sample = path.join(ROOT, "assets", "images", "news", "DgonQhYoZsP.jpg");
+  const sample = path.join(ROOT, "assets", "images", "news", "DhIA-Jdo9xq.jpg");
   const webp = path.join(tmp, "sample.webp");
   const converted = spawnSync("cwebp", ["-quiet", "-q", "80", sample, "-o", webp], {
     encoding: "utf8"

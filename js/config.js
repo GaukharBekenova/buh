@@ -52,40 +52,40 @@ window.SITE_CONFIG = {
   // ——— Новости (последние посты Instagram; обновляет GitHub Actions) ———
   news: [
     {
-      id: "DgonQhYoZsP",
-      url: "https://www.instagram.com/p/DgonQhYoZsP/",
-      date: "2026-12-07",
-      image: "assets/images/news/DgonQhYoZsP",
+      id: "DhIA-Jdo9xq",
+      url: "https://www.instagram.com/p/DhIA-Jdo9xq/",
+      date: "2026-12-19",
+      image: "assets/images/news/DhIA-Jdo9xq",
       caption:
-        "Налоговый календарь на декабрь 2026 года. Сохраните, чтобы не пропустить сроки по ИПН, ФНО и соцплатежам.",
+        "Даже если сотрудник сам об этом просит, заменить ежегодный оплачиваемый отпуск компенсацией только по его заявлению нельзя. Пока составляете график на 2027 год, проверьте остатки отпусков.",
       captionEn:
-        "December 2026 tax calendar. Save it so you don’t miss IPN, tax return, and social payment deadlines.",
+        "Even if the employee asks for it, annual paid leave cannot be replaced with compensation based only on that request. While you prepare the 2027 leave schedule, check unused leave balances.",
       captionKk:
-        "2026 жылғы желтоқсанның салық күнтізбесі. ИПН, ФНО және әлеуметтік төлем мерзімдерін өткізіп алмау үшін сақтап қойыңыз."
+        "Қызметкер өзі сұраса да, жыл сайынғы ақылы демалысты тек оның өтінішімен өтемақыға ауыстыруға болмайды. 2027 жылға демалыс кестесін жасағанда пайдаланылмаған демалыс қалдықтарын тексеріңіз."
     },
     {
-      id: "Dgnb1IxRLUE",
-      url: "https://www.instagram.com/p/Dgnb1IxRLUE/",
-      date: "2026-12-06",
-      image: "assets/images/news/Dgnb1IxRLUE",
+      id: "DhIA6FOIv7M",
+      url: "https://www.instagram.com/p/DhIA6FOIv7M/",
+      date: "2026-12-19",
+      image: "assets/images/news/DhIA6FOIv7M",
       caption:
-        "Купили авто за 8 млн ₸, продали за 9 млн ₸. Сколько налога заплатите? Пример для личной машины на учёте РК.",
+        "Больше 15 лет работаю бухгалтером, а в 2026 году снова открывала Налоговый кодекс с вопросом: «Как теперь правильно провести эту операцию?»",
       captionEn:
-        "Bought a car for 8M ₸, sold for 9M ₸. How much tax will you pay? An example for a personal car registered in Kazakhstan.",
+        "I have worked as an accountant for more than 15 years, and in 2026 I opened the Tax Code again asking: “How do I now correctly record this transaction?”",
       captionKk:
-        "Автоны 8 млн ₸-ге сатып алып, 9 млн ₸-ге саттыңыз. Қанша салық төлейсіз? ҚР есебіндегі жеке авто мысалы."
+        "15 жылдан астам бухгалтер болып жұмыс істеймін, ал 2026 жылы Салық кодексін қайта ашып: «Бұл операцияны енді қалай дұрыс жүргізу керек?» деп сұрадым."
     },
     {
-      id: "Dgmi8_9CK4b",
-      url: "https://www.instagram.com/p/Dgmi8_9CK4b/",
-      date: "2026-12-06",
-      image: "assets/images/news/Dgmi8_9CK4b",
+      id: "DhFV_M3ogJ9",
+      url: "https://www.instagram.com/p/DhFV_M3ogJ9/",
+      date: "2026-12-18",
+      image: "assets/images/news/DhFV_M3ogJ9",
       caption:
-        "Перешли на ОУР в 2026 году? Декабрь — время проверить, сколько денег остаётся бизнесу на общеустановленном режиме.",
+        "У вас есть хотя бы один сотрудник? Проверьте, действует ли у вас договор обязательного страхования работников от несчастных случаев на работе.",
       captionEn:
-        "Switched to the general tax regime in 2026? December is the time to check how much money your business keeps under GTR.",
+        "Do you have at least one employee? Check whether you have a contract for mandatory insurance of workers against accidents at work.",
       captionKk:
-        "2026 жылы жалпыға бірдей режимге өттіңіз бе? Желтоқсан — бизнесте қанша ақша қалатынын тексеретін уақыт."
+        "Кемінде бір қызметкеріңіз бар ма? Жұмыстағы жазатайым оқиғалардан қызметкерлерді міндетті сақтандыру шарты бар-жоғын тексеріңіз."
     }
   ],
 
