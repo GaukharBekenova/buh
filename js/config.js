@@ -52,6 +52,18 @@ window.SITE_CONFIG = {
   // ——— Новости (последние посты Instagram; обновляет GitHub Actions) ———
   news: [
     {
+      id: "DhKwIReo8xx",
+      url: "https://www.instagram.com/p/DhKwIReo8xx/",
+      date: "2026-12-20",
+      image: "assets/images/news/DhKwIReo8xx",
+      caption:
+        "У вас 10 сотрудников? Из-за одного изменения расходы на пенсионные взносы могут вырасти на 420 000 ₸ за год.",
+      captionEn:
+        "Do you have 10 employees? Because of one change, pension contribution costs can rise by 420,000 ₸ a year.",
+      captionKk:
+        "10 қызметкеріңіз бар ма? Бір өзгеріске байланысты зейнетақы жарналарына жұмсалатын шығын жылына 420 000 ₸-ге өсуі мүмкін."
+    },
+    {
       id: "DhIA-Jdo9xq",
       url: "https://www.instagram.com/p/DhIA-Jdo9xq/",
       date: "2026-12-19",
@@ -74,18 +86,6 @@ window.SITE_CONFIG = {
         "I have worked as an accountant for more than 15 years, and in 2026 I opened the Tax Code again asking: “How do I now correctly record this transaction?”",
       captionKk:
         "15 жылдан астам бухгалтер болып жұмыс істеймін, ал 2026 жылы Салық кодексін қайта ашып: «Бұл операцияны енді қалай дұрыс жүргізу керек?» деп сұрадым."
-    },
-    {
-      id: "DhFV_M3ogJ9",
-      url: "https://www.instagram.com/p/DhFV_M3ogJ9/",
-      date: "2026-12-18",
-      image: "assets/images/news/DhFV_M3ogJ9",
-      caption:
-        "У вас есть хотя бы один сотрудник? Проверьте, действует ли у вас договор обязательного страхования работников от несчастных случаев на работе.",
-      captionEn:
-        "Do you have at least one employee? Check whether you have a contract for mandatory insurance of workers against accidents at work.",
-      captionKk:
-        "Кемінде бір қызметкеріңіз бар ма? Жұмыстағы жазатайым оқиғалардан қызметкерлерді міндетті сақтандыру шарты бар-жоғын тексеріңіз."
     }
   ],
 

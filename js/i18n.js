@@ -209,11 +209,11 @@
       "news.more": "Смотреть в Instagram",
       "news.fallback": "Публикация в Instagram",
       "news.0":
-        "Даже если сотрудник сам об этом просит, заменить ежегодный оплачиваемый отпуск компенсацией только по его заявлению нельзя. Пока составляете график на 2027 год, проверьте остатки отпусков.",
+        "У вас 10 сотрудников? Из-за одного изменения расходы на пенсионные взносы могут вырасти на 420 000 ₸ за год.",
       "news.1":
-        "Больше 15 лет работаю бухгалтером, а в 2026 году снова открывала Налоговый кодекс с вопросом: «Как теперь правильно провести эту операцию?»",
+        "Даже если сотрудник сам об этом просит, заменить ежегодный оплачиваемый отпуск компенсацией только по его заявлению нельзя. Пока составляете график на 2027 год, проверьте остатки отпусков.",
       "news.2":
-        "У вас есть хотя бы один сотрудник? Проверьте, действует ли у вас договор обязательного страхования работников от несчастных случаев на работе.",
+        "Больше 15 лет работаю бухгалтером, а в 2026 году снова открывала Налоговый кодекс с вопросом: «Как теперь правильно провести эту операцию?»",
       "month.1": "января",
       "month.2": "февраля",
       "month.3": "марта",
@@ -452,11 +452,11 @@
       "news.more": "View on Instagram",
       "news.fallback": "Instagram post",
       "news.0":
-        "Even if the employee asks for it, annual paid leave cannot be replaced with compensation based only on that request. While you prepare the 2027 leave schedule, check unused leave balances.",
+        "Do you have 10 employees? Because of one change, pension contribution costs can rise by 420,000 ₸ a year.",
       "news.1":
-        "I have worked as an accountant for more than 15 years, and in 2026 I opened the Tax Code again asking: “How do I now correctly record this transaction?”",
+        "Even if the employee asks for it, annual paid leave cannot be replaced with compensation based only on that request. While you prepare the 2027 leave schedule, check unused leave balances.",
       "news.2":
-        "Do you have at least one employee? Check whether you have a contract for mandatory insurance of workers against accidents at work.",
+        "I have worked as an accountant for more than 15 years, and in 2026 I opened the Tax Code again asking: “How do I now correctly record this transaction?”",
       "month.1": "January",
       "month.2": "February",
       "month.3": "March",
@@ -695,11 +695,11 @@
       "news.more": "Instagram-да қарау",
       "news.fallback": "Instagram жарияланымы",
       "news.0":
-        "Қызметкер өзі сұраса да, жыл сайынғы ақылы демалысты тек оның өтінішімен өтемақыға ауыстыруға болмайды. 2027 жылға демалыс кестесін жасағанда пайдаланылмаған демалыс қалдықтарын тексеріңіз.",
+        "10 қызметкеріңіз бар ма? Бір өзгеріске байланысты зейнетақы жарналарына жұмсалатын шығын жылына 420 000 ₸-ге өсуі мүмкін.",
       "news.1":
-        "15 жылдан астам бухгалтер болып жұмыс істеймін, ал 2026 жылы Салық кодексін қайта ашып: «Бұл операцияны енді қалай дұрыс жүргізу керек?» деп сұрадым.",
+        "Қызметкер өзі сұраса да, жыл сайынғы ақылы демалысты тек оның өтінішімен өтемақыға ауыстыруға болмайды. 2027 жылға демалыс кестесін жасағанда пайдаланылмаған демалыс қалдықтарын тексеріңіз.",
       "news.2":
-        "Кемінде бір қызметкеріңіз бар ма? Жұмыстағы жазатайым оқиғалардан қызметкерлерді міндетті сақтандыру шарты бар-жоғын тексеріңіз.",
+        "15 жылдан астам бухгалтер болып жұмыс істеймін, ал 2026 жылы Салық кодексін қайта ашып: «Бұл операцияны енді қалай дұрыс жүргізу керек?» деп сұрадым.",
       "month.1": "қаңтар",
       "month.2": "ақпан",
       "month.3": "наурыз",
