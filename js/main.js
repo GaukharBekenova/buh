@@ -186,6 +186,13 @@
     return day + " " + month + " " + parts[0];
   }
 
+  function newsCaption(post, index) {
+    var lang = window.I18N && window.I18N.getLang ? window.I18N.getLang() : "ru";
+    if (lang === "en" && post.captionEn) return post.captionEn;
+    if (lang === "kk" && post.captionKk) return post.captionKk;
+    return t("news." + index) || post.caption || t("news.fallback") || "Публикация в Instagram";
+  }
+
   function renderNews() {
     var feed = $("[data-config='newsFeed']");
     if (!feed) return;
@@ -227,11 +234,11 @@
         "</div>";
       var p = article.querySelector(".news-card__body p");
       if (p) {
-        p.textContent =
-          t("news." + index) || post.caption || t("news.fallback") || "Публикация в Instagram";
+        p.textContent = newsCaption(post, index);
       }
       feed.appendChild(article);
     });
+    revealIn(feed);
   }
 
   function headerOffset() {

@@ -1,0 +1,95 @@
+name: Refresh Instagram news
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: instagram-news
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Check Instagram token
+        id: token
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        run: |
+          if [ -z "${INSTAGRAM_ACCESS_TOKEN}" ]; then
+            echo "INSTAGRAM_ACCESS_TOKEN is not set; leaving current news unchanged."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::add-mask::${INSTAGRAM_ACCESS_TOKEN}"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install image tools
+        if: steps.token.outputs.skip != 'true'
+        run: sudo apt-get update && sudo apt-get install -y webp imagemagick
+
+      - name: Fetch latest Instagram posts
+        if: steps.token.outputs.skip != 'true'
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+        run: node scripts/refresh-instagram-news.mjs
+
+      - name: Commit news when posts changed
+        id: commit
+        if: steps.token.outputs.skip != 'true'
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        run: |
+          echo "changed=false" >> "$GITHUB_OUTPUT"
+          if [ -n "${INSTAGRAM_ACCESS_TOKEN}" ] && git grep -F -- "${INSTAGRAM_ACCESS_TOKEN}" -- . ':!.git' >/dev/null; then
+            echo "Refusing to commit: access token found in the working tree."
+            exit 1
+          fi
+          git add js/config.js js/i18n.js assets/images/news
+          if git diff --cached --quiet; then
+            echo "No news changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh latest Instagram posts in News"
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: refresh
+    if: needs.refresh.outputs.changed == 'true'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Prepare static files
+        run: |
+          mkdir -p _site
+          rsync -a --exclude '.git' --exclude '.github' --exclude '_site' --exclude 'scripts' ./ _site/
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

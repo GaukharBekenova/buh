@@ -49,7 +49,7 @@ window.SITE_CONFIG = {
   sitePath: "/buh/",
   ogImage: "assets/images/hero.jpg",
 
-  // ——— Новости (последние посты Instagram; обновляйте вручную) ———
+  // ——— Новости (последние посты Instagram; обновляет GitHub Actions) ———
   news: [
     {
       id: "DgonQhYoZsP",
@@ -57,7 +57,11 @@ window.SITE_CONFIG = {
       date: "2026-12-07",
       image: "assets/images/news/DgonQhYoZsP",
       caption:
-        "Налоговый календарь на декабрь 2026 года. Сохраните, чтобы не пропустить сроки по ИПН, ФНО и соцплатежам."
+        "Налоговый календарь на декабрь 2026 года. Сохраните, чтобы не пропустить сроки по ИПН, ФНО и соцплатежам.",
+      captionEn:
+        "December 2026 tax calendar. Save it so you don’t miss IPN, tax return, and social payment deadlines.",
+      captionKk:
+        "2026 жылғы желтоқсанның салық күнтізбесі. ИПН, ФНО және әлеуметтік төлем мерзімдерін өткізіп алмау үшін сақтап қойыңыз."
     },
     {
       id: "Dgnb1IxRLUE",
@@ -65,7 +69,11 @@ window.SITE_CONFIG = {
       date: "2026-12-06",
       image: "assets/images/news/Dgnb1IxRLUE",
       caption:
-        "Купили авто за 8 млн ₸, продали за 9 млн ₸. Сколько налога заплатите? Пример для личной машины на учёте РК."
+        "Купили авто за 8 млн ₸, продали за 9 млн ₸. Сколько налога заплатите? Пример для личной машины на учёте РК.",
+      captionEn:
+        "Bought a car for 8M ₸, sold for 9M ₸. How much tax will you pay? An example for a personal car registered in Kazakhstan.",
+      captionKk:
+        "Автоны 8 млн ₸-ге сатып алып, 9 млн ₸-ге саттыңыз. Қанша салық төлейсіз? ҚР есебіндегі жеке авто мысалы."
     },
     {
       id: "Dgmi8_9CK4b",
@@ -73,7 +81,11 @@ window.SITE_CONFIG = {
       date: "2026-12-06",
       image: "assets/images/news/Dgmi8_9CK4b",
       caption:
-        "Перешли на ОУР в 2026 году? Декабрь — время проверить, сколько денег остаётся бизнесу на общеустановленном режиме."
+        "Перешли на ОУР в 2026 году? Декабрь — время проверить, сколько денег остаётся бизнесу на общеустановленном режиме.",
+      captionEn:
+        "Switched to the general tax regime in 2026? December is the time to check how much money your business keeps under GTR.",
+      captionKk:
+        "2026 жылы жалпыға бірдей режимге өттіңіз бе? Желтоқсан — бизнесте қанша ақша қалатынын тексеретін уақыт."
     }
   ],
 
