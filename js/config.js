@@ -52,6 +52,30 @@ window.SITE_CONFIG = {
   // ——— Новости (последние посты Instagram; обновляет GitHub Actions) ———
   news: [
     {
+      id: "DhNtnyzo5sp",
+      url: "https://www.instagram.com/p/DhNtnyzo5sp/",
+      date: "2026-12-21",
+      image: "assets/images/news/DhNtnyzo5sp",
+      caption:
+        "Когда ИП просит ещё уменьшить ИПН за 2026г, а ты уже применил все законные способы оптимизации.",
+      captionEn:
+        "When an SP asks to reduce IIT for 2026 even further, and you have already used every legal optimization method.",
+      captionKk:
+        "ЖК 2026 жылғы ЖТС-ті тағы азайтуды сұрағанда, ал сіз заңды оңтайландырудың барлық тәсілін қолданып қойғансыз."
+    },
+    {
+      id: "DhMmSPQIK6e",
+      url: "https://www.instagram.com/p/DhMmSPQIK6e/",
+      date: "2026-12-21",
+      image: "assets/images/news/DhMmSPQIK6e",
+      caption:
+        "Продали 31 декабря? ЭСФ нужно выписать не позднее 15 января. 3 дела, которые лучше закрыть до конца года: ЭСФ за декабрь, первичка и валюта в ТОО.",
+      captionEn:
+        "Sold on 31 December? Issue the e-invoice no later than 15 January. Three tasks better closed before year-end: December e-invoices, source documents, and foreign currency in the LLP.",
+      captionKk:
+        "31 желтоқсанда саттыңыз ба? ЭСФ-ті 15 қаңтардан кешіктірмей жазу керек. Жыл соңына дейін жапқан дұрыс 3 іс: желтоқсан ЭСФ, бастапқы құжаттар және ЖШС-дегі валюта."
+    },
+    {
       id: "DhKwIReo8xx",
       url: "https://www.instagram.com/p/DhKwIReo8xx/",
       date: "2026-12-20",
@@ -62,30 +86,6 @@ window.SITE_CONFIG = {
         "Do you have 10 employees? Because of one change, pension contribution costs can rise by 420,000 ₸ a year.",
       captionKk:
         "10 қызметкеріңіз бар ма? Бір өзгеріске байланысты зейнетақы жарналарына жұмсалатын шығын жылына 420 000 ₸-ге өсуі мүмкін."
-    },
-    {
-      id: "DhIA-Jdo9xq",
-      url: "https://www.instagram.com/p/DhIA-Jdo9xq/",
-      date: "2026-12-19",
-      image: "assets/images/news/DhIA-Jdo9xq",
-      caption:
-        "Даже если сотрудник сам об этом просит, заменить ежегодный оплачиваемый отпуск компенсацией только по его заявлению нельзя. Пока составляете график на 2027 год, проверьте остатки отпусков.",
-      captionEn:
-        "Even if the employee asks for it, annual paid leave cannot be replaced with compensation based only on that request. While you prepare the 2027 leave schedule, check unused leave balances.",
-      captionKk:
-        "Қызметкер өзі сұраса да, жыл сайынғы ақылы демалысты тек оның өтінішімен өтемақыға ауыстыруға болмайды. 2027 жылға демалыс кестесін жасағанда пайдаланылмаған демалыс қалдықтарын тексеріңіз."
-    },
-    {
-      id: "DhIA6FOIv7M",
-      url: "https://www.instagram.com/p/DhIA6FOIv7M/",
-      date: "2026-12-19",
-      image: "assets/images/news/DhIA6FOIv7M",
-      caption:
-        "Больше 15 лет работаю бухгалтером, а в 2026 году снова открывала Налоговый кодекс с вопросом: «Как теперь правильно провести эту операцию?»",
-      captionEn:
-        "I have worked as an accountant for more than 15 years, and in 2026 I opened the Tax Code again asking: “How do I now correctly record this transaction?”",
-      captionKk:
-        "15 жылдан астам бухгалтер болып жұмыс істеймін, ал 2026 жылы Салық кодексін қайта ашып: «Бұл операцияны енді қалай дұрыс жүргізу керек?» деп сұрадым."
     }
   ],
 

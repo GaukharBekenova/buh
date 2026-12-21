@@ -209,11 +209,11 @@
       "news.more": "Смотреть в Instagram",
       "news.fallback": "Публикация в Instagram",
       "news.0":
-        "У вас 10 сотрудников? Из-за одного изменения расходы на пенсионные взносы могут вырасти на 420 000 ₸ за год.",
+        "Когда ИП просит ещё уменьшить ИПН за 2026г, а ты уже применил все законные способы оптимизации.",
       "news.1":
-        "Даже если сотрудник сам об этом просит, заменить ежегодный оплачиваемый отпуск компенсацией только по его заявлению нельзя. Пока составляете график на 2027 год, проверьте остатки отпусков.",
+        "Продали 31 декабря? ЭСФ нужно выписать не позднее 15 января. 3 дела, которые лучше закрыть до конца года: ЭСФ за декабрь, первичка и валюта в ТОО.",
       "news.2":
-        "Больше 15 лет работаю бухгалтером, а в 2026 году снова открывала Налоговый кодекс с вопросом: «Как теперь правильно провести эту операцию?»",
+        "У вас 10 сотрудников? Из-за одного изменения расходы на пенсионные взносы могут вырасти на 420 000 ₸ за год.",
       "month.1": "января",
       "month.2": "февраля",
       "month.3": "марта",
@@ -452,11 +452,11 @@
       "news.more": "View on Instagram",
       "news.fallback": "Instagram post",
       "news.0":
-        "Do you have 10 employees? Because of one change, pension contribution costs can rise by 420,000 ₸ a year.",
+        "When an SP asks to reduce IIT for 2026 even further, and you have already used every legal optimization method.",
       "news.1":
-        "Even if the employee asks for it, annual paid leave cannot be replaced with compensation based only on that request. While you prepare the 2027 leave schedule, check unused leave balances.",
+        "Sold on 31 December? Issue the e-invoice no later than 15 January. Three tasks better closed before year-end: December e-invoices, source documents, and foreign currency in the LLP.",
       "news.2":
-        "I have worked as an accountant for more than 15 years, and in 2026 I opened the Tax Code again asking: “How do I now correctly record this transaction?”",
+        "Do you have 10 employees? Because of one change, pension contribution costs can rise by 420,000 ₸ a year.",
       "month.1": "January",
       "month.2": "February",
       "month.3": "March",
@@ -695,11 +695,11 @@
       "news.more": "Instagram-да қарау",
       "news.fallback": "Instagram жарияланымы",
       "news.0":
-        "10 қызметкеріңіз бар ма? Бір өзгеріске байланысты зейнетақы жарналарына жұмсалатын шығын жылына 420 000 ₸-ге өсуі мүмкін.",
+        "ЖК 2026 жылғы ЖТС-ті тағы азайтуды сұрағанда, ал сіз заңды оңтайландырудың барлық тәсілін қолданып қойғансыз.",
       "news.1":
-        "Қызметкер өзі сұраса да, жыл сайынғы ақылы демалысты тек оның өтінішімен өтемақыға ауыстыруға болмайды. 2027 жылға демалыс кестесін жасағанда пайдаланылмаған демалыс қалдықтарын тексеріңіз.",
+        "31 желтоқсанда саттыңыз ба? ЭСФ-ті 15 қаңтардан кешіктірмей жазу керек. Жыл соңына дейін жапқан дұрыс 3 іс: желтоқсан ЭСФ, бастапқы құжаттар және ЖШС-дегі валюта.",
       "news.2":
-        "15 жылдан астам бухгалтер болып жұмыс істеймін, ал 2026 жылы Салық кодексін қайта ашып: «Бұл операцияны енді қалай дұрыс жүргізу керек?» деп сұрадым.",
+        "10 қызметкеріңіз бар ма? Бір өзгеріске байланысты зейнетақы жарналарына жұмсалатын шығын жылына 420 000 ₸-ге өсуі мүмкін.",
       "month.1": "қаңтар",
       "month.2": "ақпан",
       "month.3": "наурыз",
