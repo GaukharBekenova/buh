@@ -52,6 +52,30 @@ window.SITE_CONFIG = {
   // ——— Новости (последние посты Instagram; обновляет GitHub Actions) ———
   news: [
     {
+      id: "DhP_kYcopQF",
+      url: "https://www.instagram.com/p/DhP_kYcopQF/",
+      date: "2026-12-22",
+      image: "assets/images/news/DhP_kYcopQF",
+      caption:
+        "Не получается войти в кабинет налогоплательщика ИСНА? Есть три способа авторизации: через ЭЦП, через Digital ID и через Единый личный кабинет предпринимателя (ЕЛК).",
+      captionEn:
+        "Cannot sign in to the ISNA taxpayer account? There are three authorization methods: EDS, Digital ID, and the entrepreneur's Unified Personal Account (ELK).",
+      captionKk:
+        "ИСНА салық төлеуші кабинетіне кіре алмайсыз ба? Авторизацияның үш тәсілі бар: ЭЦҚ, Digital ID және кәсіпкердің бірыңғай жеке кабинеті (ЕЛК) арқылы."
+    },
+    {
+      id: "DhPMpUXo_vS",
+      url: "https://www.instagram.com/p/DhPMpUXo_vS/",
+      date: "2026-12-22",
+      image: "assets/images/news/DhPMpUXo_vS",
+      caption:
+        "Сотрудник выходит на работу в праздник? Платить как за обычный день нельзя. Оплата не меньше чем в 1,5 раза от дневной или часовой ставки.",
+      captionEn:
+        "Is an employee working on a holiday? Pay cannot be the same as a regular day. Pay is at least 1.5 times the daily or hourly rate.",
+      captionKk:
+        "Қызметкер мерекеде жұмысқа шыға ма? Кәдімгі күнгідей төлеуге болмайды. Төлем күндік немесе сағаттық мөлшерлеменің кемінде 1,5 есесі."
+    },
+    {
       id: "DhNtnyzo5sp",
       url: "https://www.instagram.com/p/DhNtnyzo5sp/",
       date: "2026-12-21",
@@ -62,30 +86,6 @@ window.SITE_CONFIG = {
         "When an SP asks to reduce IIT for 2026 even further, and you have already used every legal optimization method.",
       captionKk:
         "ЖК 2026 жылғы ЖТС-ті тағы азайтуды сұрағанда, ал сіз заңды оңтайландырудың барлық тәсілін қолданып қойғансыз."
-    },
-    {
-      id: "DhMmSPQIK6e",
-      url: "https://www.instagram.com/p/DhMmSPQIK6e/",
-      date: "2026-12-21",
-      image: "assets/images/news/DhMmSPQIK6e",
-      caption:
-        "Продали 31 декабря? ЭСФ нужно выписать не позднее 15 января. 3 дела, которые лучше закрыть до конца года: ЭСФ за декабрь, первичка и валюта в ТОО.",
-      captionEn:
-        "Sold on 31 December? Issue the e-invoice no later than 15 January. Three tasks better closed before year-end: December e-invoices, source documents, and foreign currency in the LLP.",
-      captionKk:
-        "31 желтоқсанда саттыңыз ба? ЭСФ-ті 15 қаңтардан кешіктірмей жазу керек. Жыл соңына дейін жапқан дұрыс 3 іс: желтоқсан ЭСФ, бастапқы құжаттар және ЖШС-дегі валюта."
-    },
-    {
-      id: "DhKwIReo8xx",
-      url: "https://www.instagram.com/p/DhKwIReo8xx/",
-      date: "2026-12-20",
-      image: "assets/images/news/DhKwIReo8xx",
-      caption:
-        "У вас 10 сотрудников? Из-за одного изменения расходы на пенсионные взносы могут вырасти на 420 000 ₸ за год.",
-      captionEn:
-        "Do you have 10 employees? Because of one change, pension contribution costs can rise by 420,000 ₸ a year.",
-      captionKk:
-        "10 қызметкеріңіз бар ма? Бір өзгеріске байланысты зейнетақы жарналарына жұмсалатын шығын жылына 420 000 ₸-ге өсуі мүмкін."
     }
   ],
 

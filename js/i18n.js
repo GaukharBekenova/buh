@@ -209,11 +209,11 @@
       "news.more": "Смотреть в Instagram",
       "news.fallback": "Публикация в Instagram",
       "news.0":
-        "Когда ИП просит ещё уменьшить ИПН за 2026г, а ты уже применил все законные способы оптимизации.",
+        "Не получается войти в кабинет налогоплательщика ИСНА? Есть три способа авторизации: через ЭЦП, через Digital ID и через Единый личный кабинет предпринимателя (ЕЛК).",
       "news.1":
-        "Продали 31 декабря? ЭСФ нужно выписать не позднее 15 января. 3 дела, которые лучше закрыть до конца года: ЭСФ за декабрь, первичка и валюта в ТОО.",
+        "Сотрудник выходит на работу в праздник? Платить как за обычный день нельзя. Оплата не меньше чем в 1,5 раза от дневной или часовой ставки.",
       "news.2":
-        "У вас 10 сотрудников? Из-за одного изменения расходы на пенсионные взносы могут вырасти на 420 000 ₸ за год.",
+        "Когда ИП просит ещё уменьшить ИПН за 2026г, а ты уже применил все законные способы оптимизации.",
       "month.1": "января",
       "month.2": "февраля",
       "month.3": "марта",
@@ -452,11 +452,11 @@
       "news.more": "View on Instagram",
       "news.fallback": "Instagram post",
       "news.0":
-        "When an SP asks to reduce IIT for 2026 even further, and you have already used every legal optimization method.",
+        "Cannot sign in to the ISNA taxpayer account? There are three authorization methods: EDS, Digital ID, and the entrepreneur's Unified Personal Account (ELK).",
       "news.1":
-        "Sold on 31 December? Issue the e-invoice no later than 15 January. Three tasks better closed before year-end: December e-invoices, source documents, and foreign currency in the LLP.",
+        "Is an employee working on a holiday? Pay cannot be the same as a regular day. Pay is at least 1.5 times the daily or hourly rate.",
       "news.2":
-        "Do you have 10 employees? Because of one change, pension contribution costs can rise by 420,000 ₸ a year.",
+        "When an SP asks to reduce IIT for 2026 even further, and you have already used every legal optimization method.",
       "month.1": "January",
       "month.2": "February",
       "month.3": "March",
@@ -695,11 +695,11 @@
       "news.more": "Instagram-да қарау",
       "news.fallback": "Instagram жарияланымы",
       "news.0":
-        "ЖК 2026 жылғы ЖТС-ті тағы азайтуды сұрағанда, ал сіз заңды оңтайландырудың барлық тәсілін қолданып қойғансыз.",
+        "ИСНА салық төлеуші кабинетіне кіре алмайсыз ба? Авторизацияның үш тәсілі бар: ЭЦҚ, Digital ID және кәсіпкердің бірыңғай жеке кабинеті (ЕЛК) арқылы.",
       "news.1":
-        "31 желтоқсанда саттыңыз ба? ЭСФ-ті 15 қаңтардан кешіктірмей жазу керек. Жыл соңына дейін жапқан дұрыс 3 іс: желтоқсан ЭСФ, бастапқы құжаттар және ЖШС-дегі валюта.",
+        "Қызметкер мерекеде жұмысқа шыға ма? Кәдімгі күнгідей төлеуге болмайды. Төлем күндік немесе сағаттық мөлшерлеменің кемінде 1,5 есесі.",
       "news.2":
-        "10 қызметкеріңіз бар ма? Бір өзгеріске байланысты зейнетақы жарналарына жұмсалатын шығын жылына 420 000 ₸-ге өсуі мүмкін.",
+        "ЖК 2026 жылғы ЖТС-ті тағы азайтуды сұрағанда, ал сіз заңды оңтайландырудың барлық тәсілін қолданып қойғансыз.",
       "month.1": "қаңтар",
       "month.2": "ақпан",
       "month.3": "наурыз",
