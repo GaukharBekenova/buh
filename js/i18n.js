@@ -209,11 +209,11 @@
       "news.more": "Смотреть в Instagram",
       "news.fallback": "Публикация в Instagram",
       "news.0":
-        "Не получается войти в кабинет налогоплательщика ИСНА? Есть три способа авторизации: через ЭЦП, через Digital ID и через Единый личный кабинет предпринимателя (ЕЛК).",
+        "Оклад 80 000 + премия 30 000 = 110 000 ₸. Законно? С 1 января 2027 года минималка 110 000 ₸, и премия в неё не входит.",
       "news.1":
-        "Сотрудник выходит на работу в праздник? Платить как за обычный день нельзя. Оплата не меньше чем в 1,5 раза от дневной или часовой ставки.",
+        "ИП, проверьте свой новый чек. С января взносы за себя вырастут на 7 475 ₸ в месяц, если считать с одной минималки: 21 675 ₸ → 29 150 ₸.",
       "news.2":
-        "Когда ИП просит ещё уменьшить ИПН за 2026г, а ты уже применил все законные способы оптимизации.",
+        "Не получается войти в кабинет налогоплательщика ИСНА? Есть три способа авторизации: через ЭЦП, через Digital ID и через Единый личный кабинет предпринимателя (ЕЛК).",
       "month.1": "января",
       "month.2": "февраля",
       "month.3": "марта",
@@ -452,11 +452,11 @@
       "news.more": "View on Instagram",
       "news.fallback": "Instagram post",
       "news.0":
-        "Cannot sign in to the ISNA taxpayer account? There are three authorization methods: EDS, Digital ID, and the entrepreneur's Unified Personal Account (ELK).",
+        "Salary 80,000 + bonus 30,000 = 110,000 ₸. Is it legal? From 1 January 2027 the minimum wage is 110,000 ₸, and the bonus is not included.",
       "news.1":
-        "Is an employee working on a holiday? Pay cannot be the same as a regular day. Pay is at least 1.5 times the daily or hourly rate.",
+        "SP, check your new payment amount. From January, contributions for yourself will rise by 7,475 ₸ a month if calculated from one minimum wage: 21,675 ₸ → 29,150 ₸.",
       "news.2":
-        "When an SP asks to reduce IIT for 2026 even further, and you have already used every legal optimization method.",
+        "Cannot sign in to the ISNA taxpayer account? There are three authorization methods: EDS, Digital ID, and the entrepreneur's Unified Personal Account (ELK).",
       "month.1": "January",
       "month.2": "February",
       "month.3": "March",
@@ -695,11 +695,11 @@
       "news.more": "Instagram-да қарау",
       "news.fallback": "Instagram жарияланымы",
       "news.0":
-        "ИСНА салық төлеуші кабинетіне кіре алмайсыз ба? Авторизацияның үш тәсілі бар: ЭЦҚ, Digital ID және кәсіпкердің бірыңғай жеке кабинеті (ЕЛК) арқылы.",
+        "Жалақы 80 000 + сыйлықақы 30 000 = 110 000 ₸. Заңды ма? 2027 жылғы 1 қаңтардан бастап ең төменгі жалақы 110 000 ₸, сыйлықақы оған кірмейді.",
       "news.1":
-        "Қызметкер мерекеде жұмысқа шыға ма? Кәдімгі күнгідей төлеуге болмайды. Төлем күндік немесе сағаттық мөлшерлеменің кемінде 1,5 есесі.",
+        "ЖК, жаңа чегіңізді тексеріңіз. Қаңтардан бастап өзіңіз үшін жарналар бір ең төменгі жалақыдан есептегенде айына 7 475 ₸-ге өседі: 21 675 ₸ → 29 150 ₸.",
       "news.2":
-        "ЖК 2026 жылғы ЖТС-ті тағы азайтуды сұрағанда, ал сіз заңды оңтайландырудың барлық тәсілін қолданып қойғансыз.",
+        "ИСНА салық төлеуші кабинетіне кіре алмайсыз ба? Авторизацияның үш тәсілі бар: ЭЦҚ, Digital ID және кәсіпкердің бірыңғай жеке кабинеті (ЕЛК) арқылы.",
       "month.1": "қаңтар",
       "month.2": "ақпан",
       "month.3": "наурыз",
