@@ -52,6 +52,18 @@ window.SITE_CONFIG = {
   // ——— Новости (последние посты Instagram; обновляет GitHub Actions) ———
   news: [
     {
+      id: "DhTZjoSojym",
+      url: "https://www.instagram.com/p/DhTZjoSojym/",
+      date: "2026-12-24",
+      image: "assets/images/news/DhTZjoSojym",
+      caption:
+        "Заработали больше, чем думали? Можно получить штраф 20%. Если КПН за год выше начисленных авансов больше чем на 20%, штраф составит 20% от суммы превышения.",
+      captionEn:
+        "Earned more than you expected? You may receive a 20% fine. If corporate income tax for the year is more than 20% above the accrued advances, the fine is 20% of the excess amount.",
+      captionKk:
+        "Ойлағаннан көп таптыңыз ба? 20% айыппұл алуға болады. Егер жылдық корпоративтік табыс салығы есептелген аванстардан 20%-дан астам жоғары болса, айыппұл асып кету сомасының 20%-ын құрайды."
+    },
+    {
       id: "DhTI-o1on7K",
       url: "https://www.instagram.com/p/DhTI-o1on7K/",
       date: "2026-12-23",
@@ -74,18 +86,6 @@ window.SITE_CONFIG = {
         "SP, check your new payment amount. From January, contributions for yourself will rise by 7,475 ₸ a month if calculated from one minimum wage: 21,675 ₸ → 29,150 ₸.",
       captionKk:
         "ЖК, жаңа чегіңізді тексеріңіз. Қаңтардан бастап өзіңіз үшін жарналар бір ең төменгі жалақыдан есептегенде айына 7 475 ₸-ге өседі: 21 675 ₸ → 29 150 ₸."
-    },
-    {
-      id: "DhP_kYcopQF",
-      url: "https://www.instagram.com/p/DhP_kYcopQF/",
-      date: "2026-12-22",
-      image: "assets/images/news/DhP_kYcopQF",
-      caption:
-        "Не получается войти в кабинет налогоплательщика ИСНА? Есть три способа авторизации: через ЭЦП, через Digital ID и через Единый личный кабинет предпринимателя (ЕЛК).",
-      captionEn:
-        "Cannot sign in to the ISNA taxpayer account? There are three authorization methods: EDS, Digital ID, and the entrepreneur's Unified Personal Account (ELK).",
-      captionKk:
-        "ИСНА салық төлеуші кабинетіне кіре алмайсыз ба? Авторизацияның үш тәсілі бар: ЭЦҚ, Digital ID және кәсіпкердің бірыңғай жеке кабинеті (ЕЛК) арқылы."
     }
   ],
 

@@ -209,11 +209,11 @@
       "news.more": "Смотреть в Instagram",
       "news.fallback": "Публикация в Instagram",
       "news.0":
-        "Оклад 80 000 + премия 30 000 = 110 000 ₸. Законно? С 1 января 2027 года минималка 110 000 ₸, и премия в неё не входит.",
+        "Заработали больше, чем думали? Можно получить штраф 20%. Если КПН за год выше начисленных авансов больше чем на 20%, штраф составит 20% от суммы превышения.",
       "news.1":
-        "ИП, проверьте свой новый чек. С января взносы за себя вырастут на 7 475 ₸ в месяц, если считать с одной минималки: 21 675 ₸ → 29 150 ₸.",
+        "Оклад 80 000 + премия 30 000 = 110 000 ₸. Законно? С 1 января 2027 года минималка 110 000 ₸, и премия в неё не входит.",
       "news.2":
-        "Не получается войти в кабинет налогоплательщика ИСНА? Есть три способа авторизации: через ЭЦП, через Digital ID и через Единый личный кабинет предпринимателя (ЕЛК).",
+        "ИП, проверьте свой новый чек. С января взносы за себя вырастут на 7 475 ₸ в месяц, если считать с одной минималки: 21 675 ₸ → 29 150 ₸.",
       "month.1": "января",
       "month.2": "февраля",
       "month.3": "марта",
@@ -452,11 +452,11 @@
       "news.more": "View on Instagram",
       "news.fallback": "Instagram post",
       "news.0":
-        "Salary 80,000 + bonus 30,000 = 110,000 ₸. Is it legal? From 1 January 2027 the minimum wage is 110,000 ₸, and the bonus is not included.",
+        "Earned more than you expected? You may receive a 20% fine. If corporate income tax for the year is more than 20% above the accrued advances, the fine is 20% of the excess amount.",
       "news.1":
-        "SP, check your new payment amount. From January, contributions for yourself will rise by 7,475 ₸ a month if calculated from one minimum wage: 21,675 ₸ → 29,150 ₸.",
+        "Salary 80,000 + bonus 30,000 = 110,000 ₸. Is it legal? From 1 January 2027 the minimum wage is 110,000 ₸, and the bonus is not included.",
       "news.2":
-        "Cannot sign in to the ISNA taxpayer account? There are three authorization methods: EDS, Digital ID, and the entrepreneur's Unified Personal Account (ELK).",
+        "SP, check your new payment amount. From January, contributions for yourself will rise by 7,475 ₸ a month if calculated from one minimum wage: 21,675 ₸ → 29,150 ₸.",
       "month.1": "January",
       "month.2": "February",
       "month.3": "March",
@@ -695,11 +695,11 @@
       "news.more": "Instagram-да қарау",
       "news.fallback": "Instagram жарияланымы",
       "news.0":
-        "Жалақы 80 000 + сыйлықақы 30 000 = 110 000 ₸. Заңды ма? 2027 жылғы 1 қаңтардан бастап ең төменгі жалақы 110 000 ₸, сыйлықақы оған кірмейді.",
+        "Ойлағаннан көп таптыңыз ба? 20% айыппұл алуға болады. Егер жылдық корпоративтік табыс салығы есептелген аванстардан 20%-дан астам жоғары болса, айыппұл асып кету сомасының 20%-ын құрайды.",
       "news.1":
-        "ЖК, жаңа чегіңізді тексеріңіз. Қаңтардан бастап өзіңіз үшін жарналар бір ең төменгі жалақыдан есептегенде айына 7 475 ₸-ге өседі: 21 675 ₸ → 29 150 ₸.",
+        "Жалақы 80 000 + сыйлықақы 30 000 = 110 000 ₸. Заңды ма? 2027 жылғы 1 қаңтардан бастап ең төменгі жалақы 110 000 ₸, сыйлықақы оған кірмейді.",
       "news.2":
-        "ИСНА салық төлеуші кабинетіне кіре алмайсыз ба? Авторизацияның үш тәсілі бар: ЭЦҚ, Digital ID және кәсіпкердің бірыңғай жеке кабинеті (ЕЛК) арқылы.",
+        "ЖК, жаңа чегіңізді тексеріңіз. Қаңтардан бастап өзіңіз үшін жарналар бір ең төменгі жалақыдан есептегенде айына 7 475 ₸-ге өседі: 21 675 ₸ → 29 150 ₸.",
       "month.1": "қаңтар",
       "month.2": "ақпан",
       "month.3": "наурыз",
