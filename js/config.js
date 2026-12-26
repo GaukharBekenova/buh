@@ -52,6 +52,30 @@ window.SITE_CONFIG = {
   // ——— Новости (последние посты Instagram; обновляет GitHub Actions) ———
   news: [
     {
+      id: "DhZc_iwOR1f",
+      url: "https://www.instagram.com/p/DhZc_iwOR1f/",
+      date: "2026-12-26",
+      image: "assets/images/news/DhZc_iwOR1f",
+      caption:
+        "С 23 декабря изменились правила входа в кабинет налогоплательщика ИСНА. Теперь авторизация проходит в два этапа: вход через ЭЦП или Digital ID, затем подтверждение через SMS-код либо логин и пароль.",
+      captionEn:
+        "From 23 December the rules for logging in to the ISNA taxpayer account changed. Authorization now takes two steps: log in with an EDS or Digital ID, then confirm with an SMS code or a login and password.",
+      captionKk:
+        "23 желтоқсаннан бастап ИСНА салық төлеуші кабинетіне кіру ережелері өзгерді. Енді авторизация екі кезеңнен тұрады: ЭЦҚ немесе Digital ID арқылы кіру, содан кейін SMS-код не логин мен құпиясөз арқылы растау."
+    },
+    {
+      id: "DhYi5buItKE",
+      url: "https://www.instagram.com/p/DhYi5buItKE/",
+      date: "2026-12-26",
+      image: "assets/images/news/DhYi5buItKE",
+      caption:
+        "Не закрывайте 2026 год, пока не проверите свою 1С. Минус в кассе, задвоенные проводки, НДС не сходится с формой 300.00: такие ошибки могут всплыть уже при сдаче годовой отчётности.",
+      captionEn:
+        "Do not close 2026 until you check your 1C. A cash shortfall, duplicated entries, VAT that does not match form 300.00: such errors can surface when annual reports are filed.",
+      captionKk:
+        "2026 жылды 1С базаңызды тексермей жаппаңыз. Кассадағы минус, қайталанған өткізбелер, ҚҚС 300.00 нысанымен сәйкес келмейді: мұндай қателер жылдық есептілікті тапсырғанда шығуы мүмкін."
+    },
+    {
       id: "DhTZjoSojym",
       url: "https://www.instagram.com/p/DhTZjoSojym/",
       date: "2026-12-24",
@@ -62,30 +86,6 @@ window.SITE_CONFIG = {
         "Earned more than you expected? You may receive a 20% fine. If corporate income tax for the year is more than 20% above the accrued advances, the fine is 20% of the excess amount.",
       captionKk:
         "Ойлағаннан көп таптыңыз ба? 20% айыппұл алуға болады. Егер жылдық корпоративтік табыс салығы есептелген аванстардан 20%-дан астам жоғары болса, айыппұл асып кету сомасының 20%-ын құрайды."
-    },
-    {
-      id: "DhTI-o1on7K",
-      url: "https://www.instagram.com/p/DhTI-o1on7K/",
-      date: "2026-12-23",
-      image: "assets/images/news/DhTI-o1on7K",
-      caption:
-        "Оклад 80 000 + премия 30 000 = 110 000 ₸. Законно? С 1 января 2027 года минималка 110 000 ₸, и премия в неё не входит.",
-      captionEn:
-        "Salary 80,000 + bonus 30,000 = 110,000 ₸. Is it legal? From 1 January 2027 the minimum wage is 110,000 ₸, and the bonus is not included.",
-      captionKk:
-        "Жалақы 80 000 + сыйлықақы 30 000 = 110 000 ₸. Заңды ма? 2027 жылғы 1 қаңтардан бастап ең төменгі жалақы 110 000 ₸, сыйлықақы оған кірмейді."
-    },
-    {
-      id: "DhS53qQoEAZ",
-      url: "https://www.instagram.com/p/DhS53qQoEAZ/",
-      date: "2026-12-23",
-      image: "assets/images/news/DhS53qQoEAZ",
-      caption:
-        "ИП, проверьте свой новый чек. С января взносы за себя вырастут на 7 475 ₸ в месяц, если считать с одной минималки: 21 675 ₸ → 29 150 ₸.",
-      captionEn:
-        "SP, check your new payment amount. From January, contributions for yourself will rise by 7,475 ₸ a month if calculated from one minimum wage: 21,675 ₸ → 29,150 ₸.",
-      captionKk:
-        "ЖК, жаңа чегіңізді тексеріңіз. Қаңтардан бастап өзіңіз үшін жарналар бір ең төменгі жалақыдан есептегенде айына 7 475 ₸-ге өседі: 21 675 ₸ → 29 150 ₸."
     }
   ],
 

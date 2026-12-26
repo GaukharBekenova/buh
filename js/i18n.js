@@ -209,11 +209,11 @@
       "news.more": "Смотреть в Instagram",
       "news.fallback": "Публикация в Instagram",
       "news.0":
-        "Заработали больше, чем думали? Можно получить штраф 20%. Если КПН за год выше начисленных авансов больше чем на 20%, штраф составит 20% от суммы превышения.",
+        "С 23 декабря изменились правила входа в кабинет налогоплательщика ИСНА. Теперь авторизация проходит в два этапа: вход через ЭЦП или Digital ID, затем подтверждение через SMS-код либо логин и пароль.",
       "news.1":
-        "Оклад 80 000 + премия 30 000 = 110 000 ₸. Законно? С 1 января 2027 года минималка 110 000 ₸, и премия в неё не входит.",
+        "Не закрывайте 2026 год, пока не проверите свою 1С. Минус в кассе, задвоенные проводки, НДС не сходится с формой 300.00: такие ошибки могут всплыть уже при сдаче годовой отчётности.",
       "news.2":
-        "ИП, проверьте свой новый чек. С января взносы за себя вырастут на 7 475 ₸ в месяц, если считать с одной минималки: 21 675 ₸ → 29 150 ₸.",
+        "Заработали больше, чем думали? Можно получить штраф 20%. Если КПН за год выше начисленных авансов больше чем на 20%, штраф составит 20% от суммы превышения.",
       "month.1": "января",
       "month.2": "февраля",
       "month.3": "марта",
@@ -452,11 +452,11 @@
       "news.more": "View on Instagram",
       "news.fallback": "Instagram post",
       "news.0":
-        "Earned more than you expected? You may receive a 20% fine. If corporate income tax for the year is more than 20% above the accrued advances, the fine is 20% of the excess amount.",
+        "From 23 December the rules for logging in to the ISNA taxpayer account changed. Authorization now takes two steps: log in with an EDS or Digital ID, then confirm with an SMS code or a login and password.",
       "news.1":
-        "Salary 80,000 + bonus 30,000 = 110,000 ₸. Is it legal? From 1 January 2027 the minimum wage is 110,000 ₸, and the bonus is not included.",
+        "Do not close 2026 until you check your 1C. A cash shortfall, duplicated entries, VAT that does not match form 300.00: such errors can surface when annual reports are filed.",
       "news.2":
-        "SP, check your new payment amount. From January, contributions for yourself will rise by 7,475 ₸ a month if calculated from one minimum wage: 21,675 ₸ → 29,150 ₸.",
+        "Earned more than you expected? You may receive a 20% fine. If corporate income tax for the year is more than 20% above the accrued advances, the fine is 20% of the excess amount.",
       "month.1": "January",
       "month.2": "February",
       "month.3": "March",
@@ -695,11 +695,11 @@
       "news.more": "Instagram-да қарау",
       "news.fallback": "Instagram жарияланымы",
       "news.0":
-        "Ойлағаннан көп таптыңыз ба? 20% айыппұл алуға болады. Егер жылдық корпоративтік табыс салығы есептелген аванстардан 20%-дан астам жоғары болса, айыппұл асып кету сомасының 20%-ын құрайды.",
+        "23 желтоқсаннан бастап ИСНА салық төлеуші кабинетіне кіру ережелері өзгерді. Енді авторизация екі кезеңнен тұрады: ЭЦҚ немесе Digital ID арқылы кіру, содан кейін SMS-код не логин мен құпиясөз арқылы растау.",
       "news.1":
-        "Жалақы 80 000 + сыйлықақы 30 000 = 110 000 ₸. Заңды ма? 2027 жылғы 1 қаңтардан бастап ең төменгі жалақы 110 000 ₸, сыйлықақы оған кірмейді.",
+        "2026 жылды 1С базаңызды тексермей жаппаңыз. Кассадағы минус, қайталанған өткізбелер, ҚҚС 300.00 нысанымен сәйкес келмейді: мұндай қателер жылдық есептілікті тапсырғанда шығуы мүмкін.",
       "news.2":
-        "ЖК, жаңа чегіңізді тексеріңіз. Қаңтардан бастап өзіңіз үшін жарналар бір ең төменгі жалақыдан есептегенде айына 7 475 ₸-ге өседі: 21 675 ₸ → 29 150 ₸.",
+        "Ойлағаннан көп таптыңыз ба? 20% айыппұл алуға болады. Егер жылдық корпоративтік табыс салығы есептелген аванстардан 20%-дан астам жоғары болса, айыппұл асып кету сомасының 20%-ын құрайды.",
       "month.1": "қаңтар",
       "month.2": "ақпан",
       "month.3": "наурыз",
