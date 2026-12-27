@@ -209,11 +209,11 @@
       "news.more": "Смотреть в Instagram",
       "news.fallback": "Публикация в Instagram",
       "news.0":
-        "С 23 декабря изменились правила входа в кабинет налогоплательщика ИСНА. Теперь авторизация проходит в два этапа: вход через ЭЦП или Digital ID, затем подтверждение через SMS-код либо логин и пароль.",
+        "Покупали товары, работы или услуги у поставщиков на упрощёнке в 2026 году? После изменений Налогового кодекса РК важно соблюдать ограничения по вычетам.",
       "news.1":
-        "Не закрывайте 2026 год, пока не проверите свою 1С. Минус в кассе, задвоенные проводки, НДС не сходится с формой 300.00: такие ошибки могут всплыть уже при сдаче годовой отчётности.",
+        "С 23 декабря изменились правила входа в кабинет налогоплательщика ИСНА. Теперь авторизация проходит в два этапа: вход через ЭЦП или Digital ID, затем подтверждение через SMS-код либо логин и пароль.",
       "news.2":
-        "Заработали больше, чем думали? Можно получить штраф 20%. Если КПН за год выше начисленных авансов больше чем на 20%, штраф составит 20% от суммы превышения.",
+        "Не закрывайте 2026 год, пока не проверите свою 1С. Минус в кассе, задвоенные проводки, НДС не сходится с формой 300.00: такие ошибки могут всплыть уже при сдаче годовой отчётности.",
       "month.1": "января",
       "month.2": "февраля",
       "month.3": "марта",
@@ -452,11 +452,11 @@
       "news.more": "View on Instagram",
       "news.fallback": "Instagram post",
       "news.0":
-        "From 23 December the rules for logging in to the ISNA taxpayer account changed. Authorization now takes two steps: log in with an EDS or Digital ID, then confirm with an SMS code or a login and password.",
+        "Bought goods, works, or services from suppliers on the simplified regime in 2026? After changes to the Tax Code of the RK, observe the limits on tax deductions.",
       "news.1":
-        "Do not close 2026 until you check your 1C. A cash shortfall, duplicated entries, VAT that does not match form 300.00: such errors can surface when annual reports are filed.",
+        "From 23 December the rules for logging in to the ISNA taxpayer account changed. Authorization now takes two steps: log in with an EDS or Digital ID, then confirm with an SMS code or a login and password.",
       "news.2":
-        "Earned more than you expected? You may receive a 20% fine. If corporate income tax for the year is more than 20% above the accrued advances, the fine is 20% of the excess amount.",
+        "Do not close 2026 until you check your 1C. A cash shortfall, duplicated entries, VAT that does not match form 300.00: such errors can surface when annual reports are filed.",
       "month.1": "January",
       "month.2": "February",
       "month.3": "March",
@@ -695,11 +695,11 @@
       "news.more": "Instagram-да қарау",
       "news.fallback": "Instagram жарияланымы",
       "news.0":
-        "23 желтоқсаннан бастап ИСНА салық төлеуші кабинетіне кіру ережелері өзгерді. Енді авторизация екі кезеңнен тұрады: ЭЦҚ немесе Digital ID арқылы кіру, содан кейін SMS-код не логин мен құпиясөз арқылы растау.",
+        "2026 жылы жеңілдетілген режимдегі жеткізушілерден тауар, жұмыс не қызмет алдыңыз ба? Салық кодексі өзгерді: шегерім шектеулерін сақтау маңызды.",
       "news.1":
-        "2026 жылды 1С базаңызды тексермей жаппаңыз. Кассадағы минус, қайталанған өткізбелер, ҚҚС 300.00 нысанымен сәйкес келмейді: мұндай қателер жылдық есептілікті тапсырғанда шығуы мүмкін.",
+        "23 желтоқсаннан бастап ИСНА салық төлеуші кабинетіне кіру ережелері өзгерді. Енді авторизация екі кезеңнен тұрады: ЭЦҚ немесе Digital ID арқылы кіру, содан кейін SMS-код не логин мен құпиясөз арқылы растау.",
       "news.2":
-        "Ойлағаннан көп таптыңыз ба? 20% айыппұл алуға болады. Егер жылдық корпоративтік табыс салығы есептелген аванстардан 20%-дан астам жоғары болса, айыппұл асып кету сомасының 20%-ын құрайды.",
+        "2026 жылды 1С базаңызды тексермей жаппаңыз. Кассадағы минус, қайталанған өткізбелер, ҚҚС 300.00 нысанымен сәйкес келмейді: мұндай қателер жылдық есептілікті тапсырғанда шығуы мүмкін.",
       "month.1": "қаңтар",
       "month.2": "ақпан",
       "month.3": "наурыз",
