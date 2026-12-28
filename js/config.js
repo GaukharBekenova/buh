@@ -52,6 +52,18 @@ window.SITE_CONFIG = {
   // ——— Новости (последние посты Instagram; обновляет GitHub Actions) ———
   news: [
     {
+      id: "DhfWidMOmN_",
+      url: "https://www.instagram.com/p/DhfWidMOmN_/",
+      date: "2026-12-28",
+      image: "assets/images/news/DhfWidMOmN_",
+      caption:
+        "«Да там дел на пару часов», – думала я в первый день. А потом началось: новые счета, недостающие документы, некорректные проводки, задвоенные платежи, доначисления.",
+      captionEn:
+        "“Just a couple of hours of work,” I thought on the first day. Then it started: new accounts, missing documents, incorrect entries, duplicated payments, additional assessments.",
+      captionKk:
+        "«Ол жерде бірнеше сағаттық жұмыс», – деп ойладым бірінші күні. Сосын басталды: жаңа шоттар, жетіспейтін құжаттар, дұрыс емес өткізбелер, қайталанған төлемдер, қосымша есептеулер."
+    },
+    {
       id: "DhclgUTuyZ2",
       url: "https://www.instagram.com/p/DhclgUTuyZ2/",
       date: "2026-12-27",
@@ -74,18 +86,6 @@ window.SITE_CONFIG = {
         "From 23 December the rules for logging in to the ISNA taxpayer account changed. Authorization now takes two steps: log in with an EDS or Digital ID, then confirm with an SMS code or a login and password.",
       captionKk:
         "23 желтоқсаннан бастап ИСНА салық төлеуші кабинетіне кіру ережелері өзгерді. Енді авторизация екі кезеңнен тұрады: ЭЦҚ немесе Digital ID арқылы кіру, содан кейін SMS-код не логин мен құпиясөз арқылы растау."
-    },
-    {
-      id: "DhYi5buItKE",
-      url: "https://www.instagram.com/p/DhYi5buItKE/",
-      date: "2026-12-26",
-      image: "assets/images/news/DhYi5buItKE",
-      caption:
-        "Не закрывайте 2026 год, пока не проверите свою 1С. Минус в кассе, задвоенные проводки, НДС не сходится с формой 300.00: такие ошибки могут всплыть уже при сдаче годовой отчётности.",
-      captionEn:
-        "Do not close 2026 until you check your 1C. A cash shortfall, duplicated entries, VAT that does not match form 300.00: such errors can surface when annual reports are filed.",
-      captionKk:
-        "2026 жылды 1С базаңызды тексермей жаппаңыз. Кассадағы минус, қайталанған өткізбелер, ҚҚС 300.00 нысанымен сәйкес келмейді: мұндай қателер жылдық есептілікті тапсырғанда шығуы мүмкін."
     }
   ],
 
