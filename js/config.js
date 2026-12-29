@@ -52,6 +52,18 @@ window.SITE_CONFIG = {
   // ——— Новости (последние посты Instagram; обновляет GitHub Actions) ———
   news: [
     {
+      id: "Dhh__z9uDZe",
+      url: "https://www.instagram.com/p/Dhh__z9uDZe/",
+      date: "2026-12-29",
+      image: "assets/images/news/Dhh__z9uDZe",
+      caption:
+        "Ваш знак зодиака — Дедлайн. Читайте свой гороскоп на 2027 год: 1–4 января доедаем оливье, а к 25-му платим налоги с декабрьской зарплаты.",
+      captionEn:
+        "Your zodiac sign is Deadline. Read your 2027 horoscope: from 1 to 4 January we finish the Olivier salad, and by the 25th we pay taxes on December wages.",
+      captionKk:
+        "Сіздің жұлдызнама белгіңіз — Дедлайн. 2027 жылғы гороскопты оқыңыз: 1–4 қаңтарда оливьені жеп бітіреміз, ал 25-іне қарай желтоқсан жалақысынан салық төлейміз."
+    },
+    {
       id: "DhfWidMOmN_",
       url: "https://www.instagram.com/p/DhfWidMOmN_/",
       date: "2026-12-28",
@@ -74,18 +86,6 @@ window.SITE_CONFIG = {
         "Bought goods, works, or services from suppliers on the simplified regime in 2026? After changes to the Tax Code of the RK, observe the limits on tax deductions.",
       captionKk:
         "2026 жылы жеңілдетілген режимдегі жеткізушілерден тауар, жұмыс не қызмет алдыңыз ба? Салық кодексі өзгерді: шегерім шектеулерін сақтау маңызды."
-    },
-    {
-      id: "DhZc_iwOR1f",
-      url: "https://www.instagram.com/p/DhZc_iwOR1f/",
-      date: "2026-12-26",
-      image: "assets/images/news/DhZc_iwOR1f",
-      caption:
-        "С 23 декабря изменились правила входа в кабинет налогоплательщика ИСНА. Теперь авторизация проходит в два этапа: вход через ЭЦП или Digital ID, затем подтверждение через SMS-код либо логин и пароль.",
-      captionEn:
-        "From 23 December the rules for logging in to the ISNA taxpayer account changed. Authorization now takes two steps: log in with an EDS or Digital ID, then confirm with an SMS code or a login and password.",
-      captionKk:
-        "23 желтоқсаннан бастап ИСНА салық төлеуші кабинетіне кіру ережелері өзгерді. Енді авторизация екі кезеңнен тұрады: ЭЦҚ немесе Digital ID арқылы кіру, содан кейін SMS-код не логин мен құпиясөз арқылы растау."
     }
   ],
 

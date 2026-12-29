@@ -209,11 +209,11 @@
       "news.more": "Смотреть в Instagram",
       "news.fallback": "Публикация в Instagram",
       "news.0":
-        "«Да там дел на пару часов», – думала я в первый день. А потом началось: новые счета, недостающие документы, некорректные проводки, задвоенные платежи, доначисления.",
+        "Ваш знак зодиака — Дедлайн. Читайте свой гороскоп на 2027 год: 1–4 января доедаем оливье, а к 25-му платим налоги с декабрьской зарплаты.",
       "news.1":
-        "Покупали товары, работы или услуги у поставщиков на упрощёнке в 2026 году? После изменений Налогового кодекса РК важно соблюдать ограничения по вычетам.",
+        "«Да там дел на пару часов», – думала я в первый день. А потом началось: новые счета, недостающие документы, некорректные проводки, задвоенные платежи, доначисления.",
       "news.2":
-        "С 23 декабря изменились правила входа в кабинет налогоплательщика ИСНА. Теперь авторизация проходит в два этапа: вход через ЭЦП или Digital ID, затем подтверждение через SMS-код либо логин и пароль.",
+        "Покупали товары, работы или услуги у поставщиков на упрощёнке в 2026 году? После изменений Налогового кодекса РК важно соблюдать ограничения по вычетам.",
       "month.1": "января",
       "month.2": "февраля",
       "month.3": "марта",
@@ -452,11 +452,11 @@
       "news.more": "View on Instagram",
       "news.fallback": "Instagram post",
       "news.0":
-        "“Just a couple of hours of work,” I thought on the first day. Then it started: new accounts, missing documents, incorrect entries, duplicated payments, additional assessments.",
+        "Your zodiac sign is Deadline. Read your 2027 horoscope: from 1 to 4 January we finish the Olivier salad, and by the 25th we pay taxes on December wages.",
       "news.1":
-        "Bought goods, works, or services from suppliers on the simplified regime in 2026? After changes to the Tax Code of the RK, observe the limits on tax deductions.",
+        "“Just a couple of hours of work,” I thought on the first day. Then it started: new accounts, missing documents, incorrect entries, duplicated payments, additional assessments.",
       "news.2":
-        "From 23 December the rules for logging in to the ISNA taxpayer account changed. Authorization now takes two steps: log in with an EDS or Digital ID, then confirm with an SMS code or a login and password.",
+        "Bought goods, works, or services from suppliers on the simplified regime in 2026? After changes to the Tax Code of the RK, observe the limits on tax deductions.",
       "month.1": "January",
       "month.2": "February",
       "month.3": "March",
@@ -695,11 +695,11 @@
       "news.more": "Instagram-да қарау",
       "news.fallback": "Instagram жарияланымы",
       "news.0":
-        "«Ол жерде бірнеше сағаттық жұмыс», – деп ойладым бірінші күні. Сосын басталды: жаңа шоттар, жетіспейтін құжаттар, дұрыс емес өткізбелер, қайталанған төлемдер, қосымша есептеулер.",
+        "Сіздің жұлдызнама белгіңіз — Дедлайн. 2027 жылғы гороскопты оқыңыз: 1–4 қаңтарда оливьені жеп бітіреміз, ал 25-іне қарай желтоқсан жалақысынан салық төлейміз.",
       "news.1":
-        "2026 жылы жеңілдетілген режимдегі жеткізушілерден тауар, жұмыс не қызмет алдыңыз ба? Салық кодексі өзгерді: шегерім шектеулерін сақтау маңызды.",
+        "«Ол жерде бірнеше сағаттық жұмыс», – деп ойладым бірінші күні. Сосын басталды: жаңа шоттар, жетіспейтін құжаттар, дұрыс емес өткізбелер, қайталанған төлемдер, қосымша есептеулер.",
       "news.2":
-        "23 желтоқсаннан бастап ИСНА салық төлеуші кабинетіне кіру ережелері өзгерді. Енді авторизация екі кезеңнен тұрады: ЭЦҚ немесе Digital ID арқылы кіру, содан кейін SMS-код не логин мен құпиясөз арқылы растау.",
+        "2026 жылы жеңілдетілген режимдегі жеткізушілерден тауар, жұмыс не қызмет алдыңыз ба? Салық кодексі өзгерді: шегерім шектеулерін сақтау маңызды.",
       "month.1": "қаңтар",
       "month.2": "ақпан",
       "month.3": "наурыз",
