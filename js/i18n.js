@@ -209,11 +209,11 @@
       "news.more": "Смотреть в Instagram",
       "news.fallback": "Публикация в Instagram",
       "news.0":
-        "Ваш знак зодиака — Дедлайн. Читайте свой гороскоп на 2027 год: 1–4 января доедаем оливье, а к 25-му платим налоги с декабрьской зарплаты.",
+        "Завершаю 2026 год ещё одним профессиональным достижением — дипломом CPA Eurasia! В 2027 год — с новыми целями и возможностями!",
       "news.1":
-        "«Да там дел на пару часов», – думала я в первый день. А потом началось: новые счета, недостающие документы, некорректные проводки, задвоенные платежи, доначисления.",
+        "Сверились с контрагентами до 31 декабря? Подписанный должником акт сверки — признание долга: срок исковой давности (3 года) начинается заново.",
       "news.2":
-        "Покупали товары, работы или услуги у поставщиков на упрощёнке в 2026 году? После изменений Налогового кодекса РК важно соблюдать ограничения по вычетам.",
+        "Успейте законно уменьшить налоговую нагрузку за 2026 год! ИП и ТОО на общеустановленном режиме — проверьте, всё ли вы сделали до 31 декабря.",
       "month.1": "января",
       "month.2": "февраля",
       "month.3": "марта",
@@ -452,11 +452,11 @@
       "news.more": "View on Instagram",
       "news.fallback": "Instagram post",
       "news.0":
-        "Your zodiac sign is Deadline. Read your 2027 horoscope: from 1 to 4 January we finish the Olivier salad, and by the 25th we pay taxes on December wages.",
+        "I am closing 2026 with another professional achievement — a CPA Eurasia diploma! Into 2027 with new goals and opportunities!",
       "news.1":
-        "“Just a couple of hours of work,” I thought on the first day. Then it started: new accounts, missing documents, incorrect entries, duplicated payments, additional assessments.",
+        "Reconciled with counterparties before 31 December? A reconciliation statement signed by the debtor acknowledges the debt: the 3-year limitation period starts anew.",
       "news.2":
-        "Bought goods, works, or services from suppliers on the simplified regime in 2026? After changes to the Tax Code of the RK, observe the limits on tax deductions.",
+        "Take the chance to legally reduce your 2026 tax burden! SP and LLP on the general regime: check whether you have done everything before 31 December.",
       "month.1": "January",
       "month.2": "February",
       "month.3": "March",
@@ -695,11 +695,11 @@
       "news.more": "Instagram-да қарау",
       "news.fallback": "Instagram жарияланымы",
       "news.0":
-        "Сіздің жұлдызнама белгіңіз — Дедлайн. 2027 жылғы гороскопты оқыңыз: 1–4 қаңтарда оливьені жеп бітіреміз, ал 25-іне қарай желтоқсан жалақысынан салық төлейміз.",
+        "2026 жылды тағы бір кәсіби жетістікпен — CPA Eurasia дипломымен аяқтап отырмын! 2027 жылға — жаңа мақсаттармен және мүмкіндіктермен!",
       "news.1":
-        "«Ол жерде бірнеше сағаттық жұмыс», – деп ойладым бірінші күні. Сосын басталды: жаңа шоттар, жетіспейтін құжаттар, дұрыс емес өткізбелер, қайталанған төлемдер, қосымша есептеулер.",
+        "31 желтоқсанға дейін контрагенттермен салыстырыңыз. Борышкер қол қойған салыстыру актісі — борышты мойындау: талап қою мерзімі (3 жыл) қайта басталады.",
       "news.2":
-        "2026 жылы жеңілдетілген режимдегі жеткізушілерден тауар, жұмыс не қызмет алдыңыз ба? Салық кодексі өзгерді: шегерім шектеулерін сақтау маңызды.",
+        "2026 жылғы салық жүктемесін заңды түрде азайтып үлгеріңіз! Жалпыға бірдей режимдегі ЖК мен ЖШС — 31 желтоқсанға дейін бәрін істегеніңізді тексеріңіз.",
       "month.1": "қаңтар",
       "month.2": "ақпан",
       "month.3": "наурыз",
