@@ -52,40 +52,40 @@ window.SITE_CONFIG = {
   // ——— Новости (последние посты Instagram; обновляет GitHub Actions) ———
   news: [
     {
-      id: "Dhj-DiZIfi3",
-      url: "https://www.instagram.com/p/Dhj-DiZIfi3/",
-      date: "2026-12-30",
-      image: "assets/images/news/Dhj-DiZIfi3",
+      id: "DhnfwuwA7gZ",
+      url: "https://www.instagram.com/p/DhnfwuwA7gZ/",
+      date: "2026-12-31",
+      image: "assets/images/news/DhnfwuwA7gZ",
       caption:
-        "Завершаю 2026 год ещё одним профессиональным достижением — дипломом CPA Eurasia! В 2027 год — с новыми целями и возможностями!",
+        "С Новым 2027 годом! Пусть этот год принесёт счастье, здоровье, благополучие, финансовый успех и исполнение самых заветных желаний!",
       captionEn:
-        "I am closing 2026 with another professional achievement — a CPA Eurasia diploma! Into 2027 with new goals and opportunities!",
+        "Happy New Year 2027! May this year bring happiness, health, well-being, financial success, and the fulfillment of your most cherished wishes!",
       captionKk:
-        "2026 жылды тағы бір кәсіби жетістікпен — CPA Eurasia дипломымен аяқтап отырмын! 2027 жылға — жаңа мақсаттармен және мүмкіндіктермен!"
+        "Жаңа 2027 жыл құтты болсын! Бұл жыл бақыт, денсаулық, береке, қаржылық табыс және ең асыл тілектердің орындалуын әкелсін!"
     },
     {
-      id: "DhjtY2nIE9O",
-      url: "https://www.instagram.com/p/DhjtY2nIE9O/",
-      date: "2026-12-30",
-      image: "assets/images/news/DhjtY2nIE9O",
+      id: "Dhm5DTpOGyH",
+      url: "https://www.instagram.com/p/Dhm5DTpOGyH/",
+      date: "2026-12-31",
+      image: "assets/images/news/Dhm5DTpOGyH",
       caption:
-        "Сверились с контрагентами до 31 декабря? Подписанный должником акт сверки — признание долга: срок исковой давности (3 года) начинается заново.",
+        "Какое предсказание приготовил для тебя 2027 год? Сделай скриншот и напиши в комментариях, что тебе выпало!",
       captionEn:
-        "Reconciled with counterparties before 31 December? A reconciliation statement signed by the debtor acknowledges the debt: the 3-year limitation period starts anew.",
+        "What prediction has 2027 prepared for you? Take a screenshot and write in the comments what you got!",
       captionKk:
-        "31 желтоқсанға дейін контрагенттермен салыстырыңыз. Борышкер қол қойған салыстыру актісі — борышты мойындау: талап қою мерзімі (3 жыл) қайта басталады."
+        "2027 жыл саған қандай болжам дайындады? Скриншот жасап, түскеніңді пікірге жаз!"
     },
     {
-      id: "Dhi8YLBuYSj",
-      url: "https://www.instagram.com/p/Dhi8YLBuYSj/",
-      date: "2026-12-30",
-      image: "assets/images/news/Dhi8YLBuYSj",
+      id: "Dhlkpy5Odmd",
+      url: "https://www.instagram.com/p/Dhlkpy5Odmd/",
+      date: "2026-12-31",
+      image: "assets/images/news/Dhlkpy5Odmd",
       caption:
-        "Успейте законно уменьшить налоговую нагрузку за 2026 год! ИП и ТОО на общеустановленном режиме — проверьте, всё ли вы сделали до 31 декабря.",
+        "С Новым 2027 годом! Предпринимателям желаю много интересных проектов, вернуть вычеты и плодотворного года.",
       captionEn:
-        "Take the chance to legally reduce your 2026 tax burden! SP and LLP on the general regime: check whether you have done everything before 31 December.",
+        "Happy New Year 2027! To entrepreneurs I wish many interesting projects, recovered deductions, and a productive year.",
       captionKk:
-        "2026 жылғы салық жүктемесін заңды түрде азайтып үлгеріңіз! Жалпыға бірдей режимдегі ЖК мен ЖШС — 31 желтоқсанға дейін бәрін істегеніңізді тексеріңіз."
+        "Жаңа 2027 жыл құтты болсын! Кәсіпкерлерге көп қызықты жоба, шегерімдерді қайтару және жемісті жыл тілеймін."
     }
   ],
 

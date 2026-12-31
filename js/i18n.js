@@ -209,11 +209,11 @@
       "news.more": "Смотреть в Instagram",
       "news.fallback": "Публикация в Instagram",
       "news.0":
-        "Завершаю 2026 год ещё одним профессиональным достижением — дипломом CPA Eurasia! В 2027 год — с новыми целями и возможностями!",
+        "С Новым 2027 годом! Пусть этот год принесёт счастье, здоровье, благополучие, финансовый успех и исполнение самых заветных желаний!",
       "news.1":
-        "Сверились с контрагентами до 31 декабря? Подписанный должником акт сверки — признание долга: срок исковой давности (3 года) начинается заново.",
+        "Какое предсказание приготовил для тебя 2027 год? Сделай скриншот и напиши в комментариях, что тебе выпало!",
       "news.2":
-        "Успейте законно уменьшить налоговую нагрузку за 2026 год! ИП и ТОО на общеустановленном режиме — проверьте, всё ли вы сделали до 31 декабря.",
+        "С Новым 2027 годом! Предпринимателям желаю много интересных проектов, вернуть вычеты и плодотворного года.",
       "month.1": "января",
       "month.2": "февраля",
       "month.3": "марта",
@@ -452,11 +452,11 @@
       "news.more": "View on Instagram",
       "news.fallback": "Instagram post",
       "news.0":
-        "I am closing 2026 with another professional achievement — a CPA Eurasia diploma! Into 2027 with new goals and opportunities!",
+        "Happy New Year 2027! May this year bring happiness, health, well-being, financial success, and the fulfillment of your most cherished wishes!",
       "news.1":
-        "Reconciled with counterparties before 31 December? A reconciliation statement signed by the debtor acknowledges the debt: the 3-year limitation period starts anew.",
+        "What prediction has 2027 prepared for you? Take a screenshot and write in the comments what you got!",
       "news.2":
-        "Take the chance to legally reduce your 2026 tax burden! SP and LLP on the general regime: check whether you have done everything before 31 December.",
+        "Happy New Year 2027! To entrepreneurs I wish many interesting projects, recovered deductions, and a productive year.",
       "month.1": "January",
       "month.2": "February",
       "month.3": "March",
@@ -695,11 +695,11 @@
       "news.more": "Instagram-да қарау",
       "news.fallback": "Instagram жарияланымы",
       "news.0":
-        "2026 жылды тағы бір кәсіби жетістікпен — CPA Eurasia дипломымен аяқтап отырмын! 2027 жылға — жаңа мақсаттармен және мүмкіндіктермен!",
+        "Жаңа 2027 жыл құтты болсын! Бұл жыл бақыт, денсаулық, береке, қаржылық табыс және ең асыл тілектердің орындалуын әкелсін!",
       "news.1":
-        "31 желтоқсанға дейін контрагенттермен салыстырыңыз. Борышкер қол қойған салыстыру актісі — борышты мойындау: талап қою мерзімі (3 жыл) қайта басталады.",
+        "2027 жыл саған қандай болжам дайындады? Скриншот жасап, түскеніңді пікірге жаз!",
       "news.2":
-        "2026 жылғы салық жүктемесін заңды түрде азайтып үлгеріңіз! Жалпыға бірдей режимдегі ЖК мен ЖШС — 31 желтоқсанға дейін бәрін істегеніңізді тексеріңіз.",
+        "Жаңа 2027 жыл құтты болсын! Кәсіпкерлерге көп қызықты жоба, шегерімдерді қайтару және жемісті жыл тілеймін.",
       "month.1": "қаңтар",
       "month.2": "ақпан",
       "month.3": "наурыз",
